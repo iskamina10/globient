@@ -1,0 +1,1630 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Globient — стратегия выхода на зарубежный рынок</title>
+<meta name="theme-color" content="#9FD0FF">
+<meta name="description" content="Globient собирает стратегию выхода на новый рынок: аудитория, культура, бренд, цены, законы и план на 90 дней.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Wix+Madefor+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Globient — яркий интерфейс «Паспортный штамп»
+   Идея: продукт путешествует по странам и получает «штампы» —
+   слоганы на разных языках. Синий — основной цвет, солнечно-жёлтый,
+   маковый, мятный и сиреневый — цвета разделов. */
+:root {
+  --blue: #9FD0FF;      /* нежный голубой — основной цвет */
+  --blue-l: #C4E3FF;
+  --blue-d: #74AEE8;    /* тень кнопок, рамки */
+  --blue-ink: #1E5C9E;  /* голубой для текста и ссылок на белом */
+  --sky: #E8F4FF;
+  --sun: #FFE08A;       /* нежный жёлтый */
+  --sun-l: #FFF6DB;
+  --sun-d: #E9C25A;     /* тень жёлтых кнопок */
+  --sun-ink: #9A6F00;   /* жёлтый для текста */
+  --poppy: #FFB8A6;     /* нежный коралловый */
+  --poppy-l: #FFEDE7;
+  --poppy-ink: #B9452B;
+  --mint: #A6E8CF;      /* нежный мятный */
+  --mint-l: #E6F8F0;
+  --mint-ink: #1D7F5C;
+  --lilac: #CFC5FF;     /* нежный сиреневый */
+  --lilac-l: #F2EFFF;
+  --lilac-ink: #5B49C8;
+  --ink: #121331;
+  --ink-2: #33355A;
+  --muted: #62657F;
+  --line: #E2E4EE;
+  --fog: #F5F6FB;
+  --paper: #FFFFFF;
+  --r: 14px;
+  --rs: 10px;
+  --fh: 'Wix Madefor Display', 'Golos Text', system-ui, sans-serif;
+  --f: 'Golos Text', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --w: 1200px;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; font-family: var(--f); font-size: 17px; line-height: 1.55; color: var(--ink); background: var(--paper); -webkit-font-smoothing: antialiased; font-variant-numeric: tabular-nums; }
+a { color: inherit; }
+button, input, select, textarea { font: inherit; color: inherit; }
+h1, h2, h3, h4 { margin: 0; font-family: var(--fh); font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; }
+p { margin: 0; }
+:focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; border-radius: 6px; }
+::selection { background: var(--sun); color: var(--ink); }
+.wrap { max-width: var(--w); margin: 0 auto; padding: 0 28px; }
+.muted { color: var(--muted); }
+.hidden { display: none !important; }
+.mark { background: linear-gradient(transparent 55%, var(--sun) 55%, var(--sun) 92%, transparent 92%); padding: 0 2px; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+
+/* ── Шапка ── */
+.top { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 20px; }
+.logo { display: inline-flex; align-items: center; gap: 10px; font-family: var(--fh); font-weight: 800; font-size: 21px; letter-spacing: -0.03em; text-decoration: none; }
+.logo svg { width: 30px; height: 30px; }
+.nav { display: flex; align-items: center; gap: 26px; font-size: 15px; font-weight: 500; }
+.nav a { text-decoration: none; color: var(--ink-2); white-space: nowrap; }
+.nav a:hover, .nav a.on { color: var(--blue-ink); }
+.nav a.btn, .nav a.btn.on { color: var(--ink); }
+@media (max-width: 860px) { .nav .hide-m { display: none; } }
+
+/* ── Кнопки ── */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 50px; padding: 0 24px; border-radius: 100px; border: 0; background: var(--blue); color: var(--ink); font-weight: 600; font-size: 16px; cursor: pointer; text-decoration: none; white-space: nowrap; box-shadow: 0 4px 0 var(--blue-d); transition: transform .12s, box-shadow .12s, background .15s; position: relative; }
+.btn:hover { background: #B3DAFF; transform: translateY(-1px); box-shadow: 0 5px 0 var(--blue-d); }
+.btn:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--blue-d); }
+.btn.sun { background: var(--sun); color: var(--ink); box-shadow: 0 4px 0 var(--sun-d); }
+.btn.sun:hover { background: #FFE8A6; box-shadow: 0 5px 0 var(--sun-d); }
+.btn.sun:active { box-shadow: 0 1px 0 var(--sun-d); }
+.btn.ghost { background: var(--paper); color: var(--ink); box-shadow: inset 0 0 0 2px var(--line); }
+.btn.ghost:hover { box-shadow: inset 0 0 0 2px var(--ink); transform: none; }
+.btn.ghost:active { transform: translateY(1px); }
+.btn.small { height: 40px; padding: 0 18px; font-size: 14.5px; box-shadow: 0 3px 0 var(--blue-d); }
+.btn.small.ghost { box-shadow: inset 0 0 0 2px var(--line); }
+.btn.small.ghost:hover { box-shadow: inset 0 0 0 2px var(--ink); }
+.btn[disabled] { opacity: .5; cursor: not-allowed; transform: none; }
+.link { background: none; border: 0; padding: 0; color: var(--blue-ink); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; font-size: inherit; font-weight: 600; }
+
+/* ── Главная: первый экран ── */
+.hero { background: var(--blue); color: var(--ink); position: relative; overflow: hidden; }
+.hero::before { content: ''; position: absolute; right: -180px; top: -220px; width: 620px; height: 620px; border-radius: 50%; background: var(--blue-l); }
+.hero::after { content: ''; position: absolute; left: -120px; bottom: -260px; width: 420px; height: 420px; border-radius: 50%; border: 60px solid var(--blue-l); }
+.hero .wrap { position: relative; z-index: 1; }
+.hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 56px; align-items: center; padding-top: 84px; padding-bottom: 96px; }
+@media (max-width: 1000px) { .hero-grid { grid-template-columns: 1fr; gap: 48px; padding-top: 56px; padding-bottom: 72px; } }
+.beta { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; margin-bottom: 26px; padding: 6px 14px; border-radius: 100px; background: var(--sun); color: var(--ink); }
+.hero h1 { font-size: clamp(40px, 5.8vw, 76px); line-height: 1.0; letter-spacing: -0.035em; font-weight: 800; max-width: 12ch; }
+.hero-lead { font-size: 19px; color: var(--ink-2); max-width: 44ch; margin-top: 22px; }
+
+.builder { margin-top: 36px; background: #fff; color: var(--ink); border-radius: 20px; padding: 22px 26px; font-size: clamp(19px, 2.1vw, 24px); line-height: 1.9; font-weight: 500; max-width: 560px; box-shadow: 0 18px 40px rgba(30, 92, 158, .18); }
+.builder .slot { display: inline-block; border: 0; background: var(--sun-l); border-bottom: 3px solid var(--sun); padding: 0 6px; font-weight: 700; font-size: inherit; line-height: 1.35; border-radius: 8px 8px 2px 2px; cursor: pointer; appearance: none; -webkit-appearance: none; color: var(--ink); }
+.builder input.slot { width: 9ch; min-width: 6ch; max-width: 100%; cursor: text; }
+.builder input.slot::placeholder { color: #A08A4A; font-weight: 600; }
+.builder select.slot { padding-right: 26px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23121331' stroke-width='2'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 8px center; }
+.builder .slot:focus-visible { outline: 3px solid var(--blue-d); outline-offset: 1px; }
+.measure { position: absolute; visibility: hidden; white-space: pre; font-weight: 700; }
+.hero-cta { margin-top: 28px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+.hero-cta .note { font-size: 14.5px; color: var(--ink-2); }
+
+/* штампы */
+.stamps { position: relative; min-height: 430px; }
+.stamp { position: absolute; width: min(400px, 92%); background: #fff; color: var(--ink); border-radius: 18px; padding: 22px 24px; box-shadow: 0 22px 50px rgba(30, 92, 158, .22); }
+.stamp.s1 { left: 0; top: 0; transform: rotate(-3deg); }
+.stamp.s2 { right: 0; top: 150px; transform: rotate(2.5deg); background: var(--sun); }
+.stamp.s3 { left: 8%; top: 285px; transform: rotate(-1deg); background: var(--poppy); color: var(--ink); }
+.stamp-top { display: flex; justify-content: space-between; gap: 10px; font-size: 13px; font-weight: 600; opacity: .75; margin-bottom: 10px; }
+.stamp-top b { border: 2px solid currentColor; border-radius: 6px; padding: 0 6px; letter-spacing: .02em; }
+.stamp .sl { font-family: var(--fh); font-size: 25px; font-weight: 700; line-height: 1.2; letter-spacing: -0.01em; }
+.stamp .sl[dir=rtl] { text-align: right; }
+.stamp .tr { font-size: 14.5px; margin-top: 6px; opacity: .8; }
+@media (max-width: 1000px) { .stamps { min-height: 0; display: grid; gap: 14px; } .stamp { position: static; width: 100%; transform: none !important; } }
+
+/* лента слоганов */
+.ribbon { background: var(--sun); overflow: hidden; }
+.ribbon-track { display: flex; gap: 48px; width: max-content; padding: 16px 0; animation: ribbon 60s linear infinite; font-family: var(--fh); font-weight: 700; font-size: 21px; white-space: nowrap; }
+.ribbon-track span { display: inline-flex; align-items: center; gap: 48px; }
+.ribbon-track span::after { content: ''; width: 10px; height: 10px; border-radius: 50%; background: var(--blue); }
+.ribbon:hover .ribbon-track { animation-play-state: paused; }
+@keyframes ribbon { to { transform: translateX(-50%); } }
+
+/* секции */
+.band { padding: 96px 0; }
+.band.fog { background: var(--fog); }
+.band-head { display: grid; grid-template-columns: 1fr 1.2fr; gap: 48px; margin-bottom: 48px; align-items: end; }
+@media (max-width: 860px) { .band-head { grid-template-columns: 1fr; gap: 14px; } }
+.band h2 { font-size: clamp(30px, 3.8vw, 46px); letter-spacing: -0.03em; max-width: 15ch; }
+.band-head p { color: var(--ink-2); max-width: 52ch; font-size: 18px; }
+
+.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 0; padding: 0; }
+.steps li { list-style: none; border-radius: var(--r); padding: 26px 24px 28px; }
+.steps li:nth-child(1) { background: var(--sky); }
+.steps li:nth-child(2) { background: var(--sun-l); }
+.steps li:nth-child(3) { background: var(--mint-l); }
+.steps li:nth-child(4) { background: var(--lilac-l); }
+.steps .n { font-family: var(--fh); font-size: 44px; font-weight: 800; line-height: 1; margin-bottom: 22px; letter-spacing: -0.04em; }
+.steps li:nth-child(1) .n { color: var(--blue-ink); }
+.steps li:nth-child(2) .n { color: var(--sun-ink); }
+.steps li:nth-child(3) .n { color: var(--mint-ink); }
+.steps li:nth-child(4) .n { color: var(--lilac-ink); }
+.steps h3 { font-size: 20px; margin-bottom: 8px; }
+.steps p { color: var(--ink-2); font-size: 15.5px; }
+@media (max-width: 900px) { .steps { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .steps { grid-template-columns: 1fr; } }
+
+.contents { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.contents > div { background: #fff; border-radius: var(--r); padding: 22px; border-top: 6px solid var(--c, var(--blue)); }
+.contents b { display: block; font-family: var(--fh); font-size: 19px; margin-bottom: 8px; }
+.contents span { color: var(--muted); font-size: 15px; }
+@media (max-width: 1000px) { .contents { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .contents { grid-template-columns: 1fr; } }
+
+.example-cta { margin-top: 36px; display: flex; align-items: center; gap: 18px; flex-wrap: wrap; background: var(--lilac); color: var(--ink); border-radius: 20px; padding: 26px 30px; }
+.example-cta p { flex: 1; min-width: 260px; font-size: 17px; color: var(--ink-2); }
+.example-cta b { color: var(--ink); font-family: var(--fh); font-size: 20px; display: block; margin-bottom: 2px; }
+
+.plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; align-items: stretch; }
+.plan-col { border-radius: 20px; padding: 30px 28px; display: flex; flex-direction: column; gap: 18px; background: var(--fog); }
+.plan-col.pop { background: var(--blue); color: var(--ink); transform: translateY(-10px); box-shadow: 0 24px 50px rgba(116, 174, 232, .45); }
+.plan-name { display: flex; justify-content: space-between; align-items: center; font-family: var(--fh); font-weight: 700; font-size: 22px; }
+.plan-tag { font-family: var(--f); font-size: 13px; font-weight: 600; color: var(--ink); background: var(--sun); padding: 3px 10px; border-radius: 100px; }
+.plan-price { font-family: var(--fh); font-size: 46px; font-weight: 800; letter-spacing: -0.04em; line-height: 1; }
+.plan-price small { font-family: var(--f); font-size: 15px; font-weight: 500; opacity: .7; letter-spacing: 0; }
+.plan-later { font-size: 14.5px; opacity: .75; margin-top: 8px; }
+.plan-col ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 9px; font-size: 15.5px; }
+.plan-col li { padding-left: 26px; position: relative; }
+.plan-col li::before { content: ''; position: absolute; left: 0; top: .35em; width: 16px; height: 16px; border-radius: 50%; background: var(--mint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.3 2.3 4.7-5' fill='none' stroke='%23121331' stroke-width='2'/%3E%3C/svg%3E"); }
+.plan-col.pop li::before { background-color: var(--sun); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.3 2.3 4.7-5' fill='none' stroke='%23121331' stroke-width='2'/%3E%3C/svg%3E"); }
+.plan-col .btn { margin-top: auto; }
+.plan-col.pop .btn { background: var(--sun); color: var(--ink); box-shadow: 0 4px 0 var(--sun-d); }
+@media (max-width: 900px) { .plans { grid-template-columns: 1fr; } .plan-col.pop { transform: none; } }
+.promises { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+.promises span { font-size: 15px; background: var(--mint-l); color: #0B6B4F; border-radius: 100px; padding: 6px 14px; font-weight: 500; }
+
+.why { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.why > div { border-radius: var(--r); padding: 26px; background: #fff; }
+.why h3 { font-size: 20px; margin-bottom: 10px; }
+.why p { color: var(--muted); font-size: 15.5px; }
+.why i { display: block; width: 44px; height: 44px; border-radius: 12px; margin-bottom: 18px; }
+@media (max-width: 860px) { .why { grid-template-columns: 1fr; } }
+
+.final { padding: 100px 0; background: var(--poppy); color: var(--ink); text-align: center; }
+.final h2 { font-size: clamp(32px, 4.4vw, 56px); letter-spacing: -0.035em; max-width: 18ch; margin: 0 auto 32px; font-weight: 800; }
+.foot { background: var(--fog); color: var(--muted); padding: 32px 0 40px; font-size: 14px; }
+.foot .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+
+/* ── Бриф ── */
+.ob { display: grid; grid-template-columns: 1fr 420px; min-height: calc(100vh - 68px); }
+@media (max-width: 980px) { .ob { grid-template-columns: 1fr; } .ob-side { display: none; } }
+.ob-main { padding: 48px 28px 80px; background: var(--fog); }
+.ob-form { max-width: 640px; margin: 0 auto; background: #fff; border-radius: 20px; padding: 36px 36px 30px; box-shadow: 0 2px 0 var(--line); }
+@media (max-width: 560px) { .ob-form { padding: 24px 20px; } .ob-main { padding: 20px 14px 60px; } }
+.ob-progress { display: flex; align-items: center; gap: 16px; font-size: 14px; font-weight: 600; color: var(--blue-ink); margin-bottom: 26px; }
+.ob-bar { flex: 1; height: 8px; background: var(--sky); border-radius: 100px; overflow: hidden; }
+.ob-bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--blue-d), var(--lilac)); border-radius: 100px; transition: width .35s ease; }
+.ob h1 { font-size: clamp(28px, 3.6vw, 38px); letter-spacing: -0.03em; margin-bottom: 10px; }
+.ob .sub { color: var(--muted); margin-bottom: 30px; max-width: 52ch; }
+.field { margin-bottom: 24px; }
+.field > label, .field > .lab { display: block; font-weight: 600; font-size: 15.5px; margin-bottom: 8px; }
+.field .opt { font-weight: 400; color: var(--muted); }
+.in { width: 100%; height: 50px; padding: 0 14px; border: 2px solid var(--line); border-radius: var(--rs); background: var(--paper); font-size: 16px; transition: border-color .15s, box-shadow .15s; }
+textarea.in { height: auto; min-height: 120px; padding: 12px 14px; line-height: 1.55; resize: vertical; }
+select.in { appearance: none; -webkit-appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23121331' stroke-width='2'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; padding-right: 36px; cursor: pointer; }
+.in:hover { border-color: #C5C9DD; }
+.in:focus { outline: none; border-color: var(--blue-d); box-shadow: 0 0 0 4px var(--sky); }
+.in.err { border-color: var(--poppy-ink); }
+.ferr { color: #D2391A; font-size: 14px; margin-top: 6px; font-weight: 500; }
+.hint { color: var(--muted); font-size: 14px; margin-top: 6px; }
+.row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 560px) { .row2 { grid-template-columns: 1fr; } }
+.suggest { margin-top: 10px; display: flex; gap: 12px; align-items: center; font-size: 14px; color: var(--muted); }
+.suggest button { white-space: nowrap; flex-shrink: 0; background: var(--lilac-l); color: var(--lilac-ink); border: 0; border-radius: 100px; padding: 7px 14px; font-size: 14px; font-weight: 600; cursor: pointer; }
+.suggest button:hover { background: var(--lilac); }
+.suggest button[disabled] { opacity: .6; cursor: wait; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { border: 2px solid var(--line); background: var(--paper); border-radius: 100px; padding: 8px 16px; font-size: 15px; font-weight: 500; cursor: pointer; transition: all .12s; }
+.chip:hover { border-color: var(--blue-d); color: var(--blue-ink); }
+.chip[aria-pressed=true] { background: var(--blue); border-color: var(--blue-d); color: var(--ink); }
+
+.pick { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+@media (max-width: 560px) { .pick { grid-template-columns: 1fr; } }
+.pick button { text-align: left; border: 2px solid var(--line); border-radius: var(--r); background: var(--paper); padding: 14px 16px; cursor: pointer; }
+.pick button:hover { border-color: var(--blue-d); }
+.pick button[aria-pressed=true] { border-color: var(--blue-d); background: var(--sky); }
+.pick b { display: block; font-family: var(--fh); font-weight: 700; font-size: 18px; }
+.pick span { font-size: 14px; color: var(--muted); }
+.note-box { background: var(--mint-l); border-radius: var(--rs); padding: 14px 16px; font-size: 15px; color: #0B4D3A; margin-bottom: 24px; }
+
+.ob-nav { display: flex; justify-content: space-between; align-items: center; margin-top: 34px; gap: 12px; }
+.auth-switch { font-size: 15px; color: var(--muted); margin: -6px 0 6px; }
+.alert { background: var(--poppy-l); color: #A82A10; border-radius: var(--rs); padding: 12px 14px; font-size: 15px; font-weight: 500; margin-bottom: 18px; }
+
+.summary { margin: 0 0 28px; background: var(--fog); border-radius: var(--r); padding: 6px 18px; }
+.summary div { display: grid; grid-template-columns: 120px 1fr; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.summary div:last-child { border-bottom: 0; }
+.summary .k { color: var(--muted); }
+
+.ob-side { background: var(--blue); color: var(--ink); padding: 48px 32px; }
+.ob-side-in { position: sticky; top: 116px; }
+.ob-side h2 { font-size: 22px; margin-bottom: 18px; }
+.pv > div { padding: 11px 0; border-bottom: 1px solid rgba(18,19,49,.12); }
+.pv .k { font-size: 13px; color: #3F5A78; margin-bottom: 2px; }
+.pv .v { font-size: 15.5px; font-weight: 600; overflow-wrap: anywhere; }
+.pv .v.empty { color: #6C88A6; font-weight: 400; padding: 0; background: none; border-radius: 0; }
+.ready { margin-top: 24px; background: rgba(255,255,255,.5); border-radius: var(--r); padding: 16px; }
+.ready-top { display: flex; justify-content: space-between; align-items: baseline; font-size: 14px; margin-bottom: 10px; }
+.ready-top b { font-family: var(--fh); font-size: 28px; color: var(--ink); }
+.ready .ob-bar { background: rgba(255,255,255,.7); }
+.ready .ob-bar i { background: var(--blue-ink); }
+.ready .hint { color: var(--ink-2); }
+
+/* ── Ожидание анализа ── */
+.wait { max-width: 760px; margin: 0 auto; padding: 64px 28px 96px; }
+.wait h1 { font-size: clamp(30px, 4vw, 44px); letter-spacing: -0.03em; margin-bottom: 12px; }
+.wait .sub { color: var(--muted); margin-bottom: 36px; }
+.wait-bar { height: 14px; background: var(--sky); border-radius: 100px; overflow: hidden; }
+.wait-bar i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--blue-d), var(--lilac), var(--poppy)); border-radius: 100px; transition: width .6s ease; }
+.wait-meta { display: flex; justify-content: space-between; font-size: 15.5px; margin: 12px 0 30px; }
+.wait-meta b { font-family: var(--fh); color: var(--blue-ink); font-size: 20px; }
+.agents { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+@media (max-width: 600px) { .agents { grid-template-columns: 1fr; } }
+.agent { display: grid; grid-template-columns: 40px 1fr auto; gap: 12px; align-items: center; padding: 14px 16px; border-radius: var(--r); background: var(--fog); transition: background .25s; }
+.agent .dot { width: 40px; height: 40px; border-radius: 12px; background: #fff; display: grid; place-items: center; font-family: var(--fh); font-weight: 800; color: var(--muted); }
+.agent.work { background: var(--sky); }
+.agent.work .dot { background: var(--blue); color: var(--ink); animation: pulse 1s ease-in-out infinite; }
+.agent.done { background: var(--mint-l); }
+.agent.done .dot { background: var(--mint); color: var(--ink); }
+.agent.fail { background: var(--sun-l); }
+.agent.fail .dot { background: var(--sun); color: var(--ink); }
+.agent b { font-weight: 600; font-size: 16px; }
+.agent span { display: block; font-size: 13.5px; color: var(--muted); }
+.agent em { font-style: normal; font-size: 13.5px; font-weight: 600; color: var(--muted); }
+.agent.done em { color: var(--mint-ink); }
+.agent.work em { color: var(--blue-ink); }
+@keyframes pulse { 50% { transform: scale(.88); } }
+
+/* ── Отчёт ── */
+.rep-band { background: var(--blue); color: var(--ink); }
+.rep-band .wrap { padding-top: 44px; padding-bottom: 40px; }
+.rep-band h1 { font-size: clamp(32px, 4.6vw, 58px); letter-spacing: -0.035em; font-weight: 800; max-width: 22ch; margin-bottom: 18px; }
+.rep-meta { display: flex; flex-wrap: wrap; gap: 8px; font-size: 14px; }
+.rep-meta span { background: rgba(255,255,255,.6); border-radius: 100px; padding: 5px 12px; }
+.rep-meta span.ai { background: var(--sun); color: var(--ink); font-weight: 600; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; position: relative; }
+.rep-band .btn.ghost { background: rgba(255,255,255,.7); color: var(--ink); box-shadow: inset 0 0 0 2px rgba(18,19,49,.12); }
+.rep-band .btn.ghost:hover { box-shadow: inset 0 0 0 2px var(--ink); }
+.menu { position: absolute; top: 50px; z-index: 30; background: var(--paper); color: var(--ink); border-radius: var(--r); box-shadow: 0 18px 40px rgba(18,19,49,.22); padding: 6px; min-width: 260px; }
+.menu button { display: block; width: 100%; text-align: left; background: none; border: 0; padding: 10px 12px; border-radius: 8px; cursor: pointer; font-size: 15px; font-weight: 600; }
+.menu button:hover { background: var(--sky); }
+.menu span { display: block; font-size: 13px; color: var(--muted); font-weight: 400; }
+.warn { background: var(--sun-l); color: var(--ink); border-radius: var(--r); padding: 14px 18px; font-size: 15px; margin-top: 22px; }
+.warn p + p { margin-top: 6px; }
+
+.rep { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 56px; padding: 32px 28px 120px; max-width: var(--w); margin: 0 auto; }
+.rep > article { min-width: 0; }
+@media (max-width: 980px) { .rep { grid-template-columns: minmax(0, 1fr); gap: 0; padding-top: 0; } }
+.toc { position: sticky; top: 92px; align-self: start; padding-top: 24px; }
+.toc a { display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-radius: 10px; text-decoration: none; color: var(--ink-2); font-size: 15px; font-weight: 500; }
+.toc a::before { content: ''; width: 10px; height: 10px; border-radius: 50%; background: var(--c, var(--blue)); flex-shrink: 0; }
+.toc a:hover { background: var(--fog); }
+.toc a.on { background: var(--fog); color: var(--ink); font-weight: 700; }
+@media (max-width: 980px) {
+  .toc { position: sticky; top: 68px; z-index: 20; background: var(--paper); display: flex; overflow-x: auto; gap: 4px; padding: 10px 28px; margin: 0 -28px 8px; border-bottom: 1px solid var(--line); scrollbar-width: none; }
+  .toc a { white-space: nowrap; padding: 6px 12px; }
+}
+
+.sec { padding: 52px 0 8px; scroll-margin-top: 84px; }
+.sec-h { display: flex; align-items: center; gap: 14px; margin-bottom: 24px; }
+.sec-h i { width: 14px; height: 40px; border-radius: 6px; background: var(--c, var(--blue)); flex-shrink: 0; }
+.sec-h h2 { font-size: clamp(26px, 3vw, 34px); letter-spacing: -0.03em; }
+.sec h3 { font-size: 19px; margin: 34px 0 14px; }
+.lead { font-family: var(--fh); font-size: clamp(20px, 2.2vw, 25px); line-height: 1.35; letter-spacing: -0.015em; font-weight: 600; max-width: 38ch; }
+.insight { margin: 24px 0; background: var(--sun); border-radius: var(--r); padding: 20px 24px; font-size: 18px; line-height: 1.5; font-weight: 500; }
+.insight .k { display: block; font-size: 13.5px; font-weight: 700; margin-bottom: 6px; opacity: .7; }
+.insight.mint { background: var(--mint-l); }
+.prose { max-width: 68ch; color: var(--ink-2); }
+
+.scores { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 28px 0; }
+.scores > div { border-radius: var(--r); padding: 18px; background: var(--fog); }
+.scores > div:nth-child(1) { background: var(--sky); }
+.scores > div:nth-child(2) { background: var(--mint-l); }
+.scores > div:nth-child(3) { background: var(--sun-l); }
+.scores > div:nth-child(4) { background: var(--lilac-l); }
+.scores .k { font-size: 14px; color: var(--ink-2); font-weight: 600; }
+.scores .v { font-family: var(--fh); font-size: 36px; font-weight: 800; letter-spacing: -0.03em; margin: 4px 0 8px; line-height: 1.1; }
+.scores .v.sm { font-size: 23px; line-height: 1.2; }
+.scores .v small { font-size: 16px; color: var(--muted); font-weight: 500; }
+.scores p { font-size: 14px; color: var(--ink-2); line-height: 1.45; }
+.meter { height: 8px; border-radius: 100px; background: rgba(18,19,49,.1); overflow: hidden; margin-bottom: 10px; }
+.meter i { display: block; height: 100%; border-radius: 100px; background: var(--c, var(--blue)); }
+.scores.two { grid-template-columns: 1fr 1fr 2fr; }
+@media (max-width: 800px) { .scores, .scores.two { grid-template-columns: 1fr 1fr; } }
+
+.tbl-wrap { overflow-x: auto; margin: 0 0 8px; border-radius: var(--r); border: 1px solid var(--line); }
+table.tbl { width: 100%; border-collapse: collapse; font-size: 15px; }
+.tbl th { text-align: left; font-weight: 700; font-size: 13.5px; color: var(--ink-2); padding: 12px 14px; background: var(--fog); vertical-align: bottom; }
+.tbl td { padding: 13px 14px; border-top: 1px solid var(--line); vertical-align: top; }
+.tbl td:first-child { font-weight: 600; }
+.tbl tr.you td { background: var(--sun-l); }
+.pill { display: inline-block; font-size: 13px; font-weight: 600; border-radius: 100px; padding: 2px 10px; white-space: nowrap; }
+.pill.must { background: var(--poppy-l); color: #A82A10; }
+.pill.rec { background: var(--sky); color: var(--blue-ink); }
+
+.list { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.list li { background: var(--fog); border-radius: var(--rs); padding: 14px 16px; }
+.list b { font-weight: 700; }
+.list .d { color: var(--ink-2); margin-top: 3px; font-size: 15.5px; }
+.list.plain li { padding-left: 42px; position: relative; font-size: 15.5px; }
+.list.plain li::before { content: ''; position: absolute; left: 16px; top: 18px; width: 14px; height: 14px; border-radius: 50%; background: var(--mint-ink); }
+.list.risk li { background: var(--poppy-l); }
+.list.risk li::before { background: var(--poppy-ink); border-radius: 3px; transform: rotate(45deg); }
+
+.persona { background: var(--poppy); color: var(--ink); border-radius: 20px; padding: 26px; display: grid; grid-template-columns: 190px 1fr; gap: 26px; }
+.persona .av { width: 64px; height: 64px; border-radius: 50%; background: #fff; color: var(--ink); display: grid; place-items: center; font-family: var(--fh); font-weight: 800; font-size: 26px; margin-bottom: 12px; }
+.persona .nm { font-family: var(--fh); font-size: 24px; font-weight: 800; }
+.persona .ag { opacity: .85; font-size: 15px; }
+.persona .bp { margin-top: 12px; background: rgba(255,255,255,.55); border-radius: 12px; padding: 12px 14px; font-size: 15px; }
+@media (max-width: 640px) { .persona { grid-template-columns: 1fr; gap: 10px; } }
+
+.slogans { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.slogans li { display: grid; grid-template-columns: 1.1fr 1fr; gap: 24px; padding: 18px 20px; border-radius: var(--r); background: var(--sun-l); }
+.slogans li:nth-child(2n) { background: var(--lilac-l); }
+.slogans .t { font-family: var(--fh); font-size: 23px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.3; }
+.slogans .s { color: var(--muted); font-size: 14.5px; margin-top: 4px; }
+@media (max-width: 640px) { .slogans li { grid-template-columns: 1fr; gap: 6px; } }
+.names { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.names > div { padding: 20px; border-radius: var(--r); background: var(--fog); border-top: 6px solid var(--c); }
+.names > div:nth-child(1) { --c: var(--blue); }
+.names > div:nth-child(2) { --c: var(--poppy); }
+.names > div:nth-child(3) { --c: var(--mint); }
+.names .nm { font-family: var(--fh); font-size: 26px; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 6px; overflow-wrap: anywhere; }
+.names p { font-size: 15px; color: var(--ink-2); margin-top: 6px; }
+.names .s { color: var(--muted); }
+@media (max-width: 800px) { .names { grid-template-columns: 1fr; } }
+.dodont { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+@media (max-width: 640px) { .dodont { grid-template-columns: 1fr; } }
+
+.split { display: flex; height: 48px; border-radius: 12px; overflow: hidden; margin: 6px 0 14px; gap: 3px; }
+.split i { display: flex; align-items: center; justify-content: center; font-style: normal; font-weight: 700; font-size: 14.5px; color: var(--ink); min-width: 40px; }
+.legend { display: grid; gap: 8px; }
+.legend > div { display: grid; grid-template-columns: 16px 1fr 60px; gap: 14px; padding: 12px 14px; border-radius: var(--rs); background: var(--fog); align-items: baseline; }
+.legend .sw { width: 16px; height: 16px; border-radius: 5px; align-self: center; }
+.legend .pc { text-align: right; font-family: var(--fh); font-weight: 800; font-size: 18px; }
+
+.stages { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.stage { padding: 22px; border-radius: 18px; background: var(--fog); border-top: 8px solid var(--c); }
+.stage:nth-child(1) { --c: var(--blue); }
+.stage:nth-child(2) { --c: var(--sun); }
+.stage:nth-child(3) { --c: var(--mint); }
+.stage .p { display: inline-block; font-size: 13.5px; font-weight: 700; background: #fff; border-radius: 100px; padding: 3px 10px; }
+.stage h3 { margin: 12px 0 8px; font-size: 21px; }
+.stage .g { color: var(--ink-2); font-size: 15px; margin-bottom: 12px; }
+.stage ul { margin: 0 0 14px; padding: 0; list-style: none; display: grid; gap: 6px; }
+.stage li { font-size: 15px; padding: 9px 12px 9px 34px; position: relative; background: #fff; border-radius: 10px; }
+.stage li::before { content: ''; position: absolute; left: 12px; top: 14px; width: 12px; height: 12px; border-radius: 4px; border: 2px solid var(--c); }
+.stage .pain { font-size: 14.5px; background: var(--poppy-l); border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; }
+.stage .res { font-size: 14.5px; color: var(--ink-2); }
+@media (max-width: 900px) { .stages { grid-template-columns: 1fr; } }
+
+.sources { font-size: 14px; padding-left: 20px; }
+.sources a { color: var(--blue-ink); }
+.cost-line { font-size: 14px; color: var(--ink-2); margin-top: 32px; padding: 14px 18px; border-radius: var(--r); background: var(--mint-l); }
+
+/* ── Чат ── */
+.chat { position: fixed; top: 0; right: 0; bottom: 0; width: min(460px, 100vw); background: var(--paper); box-shadow: -20px 0 50px rgba(18,19,49,.18); z-index: 80; display: flex; flex-direction: column; transform: translateX(100%); visibility: hidden; transition: transform .25s ease, visibility 0s .25s; }
+.chat.open { transform: none; visibility: visible; transition: transform .25s ease; }
+.chat-head { height: 68px; display: flex; align-items: center; justify-content: space-between; padding: 0 20px; background: var(--blue); color: var(--ink); }
+.chat-head b { font-family: var(--fh); font-weight: 700; font-size: 18px; }
+.x { background: rgba(255,255,255,.55); border: 0; width: 38px; height: 38px; border-radius: 10px; cursor: pointer; font-size: 22px; line-height: 1; color: var(--ink); }
+.x:hover { background: #fff; }
+.chat-log { flex: 1; overflow-y: auto; padding: 20px; display: flex; flex-direction: column; gap: 12px; background: var(--fog); }
+.msg { max-width: 92%; font-size: 15px; line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere; }
+.msg.u { align-self: flex-end; background: var(--blue); color: var(--ink); padding: 10px 14px; border-radius: 16px 16px 4px 16px; }
+.msg.a { align-self: flex-start; background: #fff; padding: 12px 14px; border-radius: 16px 16px 16px 4px; box-shadow: 0 1px 0 var(--line); }
+.msg.a .src { margin-top: 8px; font-size: 13px; color: var(--muted); white-space: normal; }
+.msg.a .src a { color: var(--blue-ink); }
+.msg.typing { color: var(--muted); }
+.chat-sugg { display: flex; flex-wrap: wrap; gap: 8px; padding: 12px 20px; background: var(--fog); }
+.chat-sugg button { border: 0; background: var(--lilac-l); color: var(--lilac-ink); border-radius: 100px; padding: 7px 13px; font-size: 14px; font-weight: 500; cursor: pointer; text-align: left; }
+.chat-sugg button:hover { background: var(--lilac); }
+.chat-form { display: flex; gap: 8px; padding: 14px 20px 20px; border-top: 1px solid var(--line); }
+.chat-form textarea { flex: 1; min-height: 50px; max-height: 140px; height: 50px; padding: 12px; resize: none; }
+
+/* ── Страницы ── */
+.page { max-width: var(--w); margin: 0 auto; padding: 56px 28px 96px; }
+.page h1 { font-size: clamp(32px, 4.4vw, 50px); letter-spacing: -0.035em; margin-bottom: 10px; }
+.reports { margin-top: 32px; display: grid; gap: 10px; }
+.reports a { display: grid; grid-template-columns: 1fr 160px 150px; gap: 20px; padding: 18px 22px; border-radius: var(--r); background: var(--fog); text-decoration: none; align-items: center; transition: background .15s; }
+.reports a:hover { background: var(--sky); }
+.reports b { font-family: var(--fh); font-weight: 700; font-size: 19px; }
+.reports span { color: var(--muted); font-size: 15px; }
+.reports .st { justify-self: start; font-size: 13.5px; font-weight: 600; border-radius: 100px; padding: 4px 12px; background: var(--mint-l); color: #0B6B4F; }
+@media (max-width: 640px) { .reports a { grid-template-columns: 1fr; gap: 4px; } }
+.empty { padding: 32px; color: var(--muted); background: var(--fog); border-radius: var(--r); }
+.login-card { max-width: 520px; background: #fff; }
+
+.toast { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%); background: var(--ink); color: #fff; padding: 14px 20px; border-radius: 14px; font-size: 15px; font-weight: 500; z-index: 100; box-shadow: 0 14px 34px rgba(0,0,0,.25); max-width: calc(100vw - 40px); }
+
+@media (max-width: 520px) {
+  .wrap { padding-left: 20px; padding-right: 20px; }
+  .nav { gap: 12px; font-size: 14px; }
+  .logo { font-size: 18px; }
+  .band { padding: 64px 0; }
+  .rep, .page { padding-left: 20px; padding-right: 20px; }
+  .toc { margin: 0 -20px 8px; padding-left: 20px; }
+  .builder { padding: 16px 18px; }
+}
+
+/* ── Печать / PDF ── */
+@media print {
+  @page { margin: 14mm 12mm; }
+  body { font-size: 10.5pt; }
+  .top, .toc, .actions, .chat, .toast, .foot, .no-print { display: none !important; }
+  .rep { display: block; padding: 0; }
+  .rep-band { background: #fff !important; color: var(--ink) !important; border-bottom: 3pt solid var(--blue); }
+  .rep-band .wrap { padding: 0 0 12pt; }
+  .rep-meta span { background: var(--fog) !important; }
+  .sec { padding-top: 16pt; }
+  .sec-h { break-after: avoid; }
+  .tbl tr, .list li, .stage, .names > div, .slogans li, .scores > div { break-inside: avoid; }
+  .stages { grid-template-columns: 1fr; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+
+/* ── Окно (ссылка, текст файла) ── */
+.modal { position: fixed; inset: 0; z-index: 120; background: rgba(18,19,49,.45); display: grid; place-items: center; padding: 20px; }
+.modal-box { background: #fff; border-radius: 20px; padding: 26px; width: min(560px, 100%); box-shadow: 0 30px 60px rgba(0,0,0,.25); }
+.modal-box h3 { font-size: 22px; margin-bottom: 8px; }
+.modal-box p { color: var(--ink-2); font-size: 15.5px; margin-bottom: 16px; }
+.modal-box textarea.in { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; min-height: 220px; }
+.modal-actions { display: flex; gap: 10px; justify-content: flex-end; margin-top: 16px; flex-wrap: wrap; }
+@media (max-width: 520px) {
+  .nav .btn.small { height: 38px; padding: 0 14px; font-size: 14px; }
+  .logo svg { width: 26px; height: 26px; }
+}
+@media (max-width: 420px) { .nav [data-nav=reports] { display: none; } }
+
+/* Подсказка для просмотрщиков без JavaScript (скрывается, когда сайт запустился) */
+.nojs { background: var(--poppy); color: var(--ink); font-weight: 600; font-size: 16px; padding: 14px 0; }
+
+</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='12' cy='16' r='10' fill='%239FD0FF'/%3E%3Ccircle cx='22' cy='16' r='7' fill='%23FFE08A' stroke='white' stroke-width='2.5'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#/" aria-label="Globient, на главную">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="12" cy="16" r="10" fill="#9FD0FF"/><circle cx="22" cy="16" r="7" fill="#FFE08A" stroke="#fff" stroke-width="2.5"/></svg>
+      Globient
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#/how" class="hide-m" data-nav="how">Как это работает</a>
+      <a href="#/example" class="hide-m" data-nav="example">Пример отчёта</a>
+      <a href="#/pricing" class="hide-m" data-nav="pricing">Тарифы</a>
+      <a href="#/reports" data-nav="reports">Мои отчёты</a>
+      <a href="#/brief" class="btn small" data-nav="brief">Начать анализ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="app"><div class="nojs" id="nojs"><div class="wrap">Сайт открыт во встроенном просмотре, который не запускает кнопки. Откройте файл в браузере: на компьютере — в Chrome или Edge, на iPad и iPhone — по ссылке на сайт.</div></div><section class="hero"><div class="wrap hero-grid"><div><span class="beta">Открытая бета, всё бесплатно</span><h1>Ваш продукт заговорит на языке нового рынка</h1><p class="hero-lead">Globient изучает культуру, цены, законы и конкурентов страны, куда вы хотите выйти, и за несколько минут собирает стратегию, с которой можно начинать работу.</p><div class="builder">Мы — <input class="slot" id="hCo" placeholder="название" value="" aria-label="Название компании" maxlength="40" style="width: 131px;"> из <select class="slot" id="hOrg" aria-label="Родная страна" style="width: 166px;"><option selected="">Казахстан</option><option>Узбекистан</option><option>Кыргызстан</option><option>Таджикистан</option><option>Россия</option><option>Беларусь</option><option>Украина</option><option>Грузия</option><option>США</option><option>Германия</option><option>Великобритания</option><option>ОАЭ</option><option>Китай</option><option>Израиль</option><option>Другая страна</option></select>. Хотим продавать в <select class="slot" id="hTgt" aria-label="Целевой рынок" style="width: 187px;"><option>США</option><option>Евросоюз</option><option>Германия</option><option>Франция</option><option>Великобритания</option><option selected="">ОАЭ / Залив</option><option>Китай</option><option>Япония</option><option>Южная Корея</option><option>Бразилия</option><option>Индия</option><option>Турция</option><option>Мексика</option><option>Индонезия</option></select>.</div><div class="hero-cta"><a class="btn sun" href="#/brief" id="hGo">Заполнить бриф</a><a class="link" href="#/example">Посмотреть пример отчёта</a></div></div><div class="stamps" id="stamps" aria-live="polite"><div class="stamp s1"><div class="stamp-top"><span>Ваш бренд в ОАЭ / Залив</span><b>AED</b></div><div class="sl" dir="rtl">صُنع بعناية من أجلك</div><div class="tr">Сделано с заботой для тебя</div></div><div class="stamp s2"><div class="stamp-top"><span>Ваш бренд в Южная Корея</span><b>KRW</b></div><div class="sl">매일이 조금 더 특별하게</div><div class="tr">Чтобы каждый день был чуть особеннее</div></div><div class="stamp s3"><div class="stamp-top"><span>Ваш бренд в Германия</span><b>EUR</b></div><div class="sl">Klein. Klar. Gut.</div><div class="tr">Небольшой. Понятный. Хороший.</div></div></div></div></section><div class="ribbon" aria-hidden="true"><div class="ribbon-track" id="ribbon"><span>Ваш бренд. Made with care, made for you.</span><span>Ваш бренд. Ehrlich gemacht.</span><span>Ваш бренд, tout simplement.</span><span dir="rtl">Ваш бренд… جودة تستحقها</span><span>Ваш бренд，用心为你</span><span>Ваш бренд、まっすぐな品質。</span><span>Ваш бренд, 진심을 담다</span><span>Ваш бренд: feito com cuidado pra você</span><span>Ваш бренд: özenle, senin için</span><span>Ваш бренд: hecho con cariño para ti</span><span>Ваш бренд, dibuat dengan sepenuh hati</span><span>Ваш бренд. Made with care, made for you.</span><span>Ваш бренд. Ehrlich gemacht.</span><span>Ваш бренд, tout simplement.</span><span dir="rtl">Ваш бренд… جودة تستحقها</span><span>Ваш бренд，用心为你</span><span>Ваш бренд、まっすぐな品質。</span><span>Ваш бренд, 진심을 담다</span><span>Ваш бренд: feito com cuidado pra você</span><span>Ваш бренд: özenle, senin için</span><span>Ваш бренд: hecho con cariño para ti</span><span>Ваш бренд, dibuat dengan sepenuh hati</span></div></div><section class="band" id="how"><div class="wrap"><div class="band-head"><h2>Как это работает</h2><p>Над брифом работает не один ответ ИИ, а команда агентов. Каждый отвечает за свою часть, как сотрудники консалтингового агентства.</p></div><ol class="steps"><li><div class="n">1</div><h3>Бриф</h3><p>Вы рассказываете о компании, продукте, клиентах и стране, куда хотите выйти. Около 5 минут.</p></li><li><div class="n">2</div><h3>Исследование</h3><p>Агент-исследователь ищет в Google свежие цены, конкурентов, законы и тренды этой страны.</p></li><li><div class="n">3</div><h3>Команда специалистов</h3><p>Стратег, культуролог, бренд-стратег, экономист и юрист пишут свои разделы, планировщик собирает план.</p></li><li><div class="n">4</div><h3>Отчёт и вопросы</h3><p>Вы читаете отчёт, скачиваете PDF, выгружаете задачи команде и уточняете детали в чате с ИИ.</p></li></ol></div></section><section class="band fog"><div class="wrap"><div class="band-head"><h2>Что будет в отчёте</h2><p>Каждый раздел написан под ваш продукт и вашу страну: цены в местной валюте, реальные площадки, законы и конкуренты.</p></div><div class="contents"><div style="--c:var(--blue-d)"><b>Обзор</b><span>Оценка рынка и готовности, УТП под страну, главные риски</span></div><div style="--c:var(--poppy)"><b>Аудитория</b><span>Портрет покупателя в новой стране, его боли и момент, когда они ощущаются</span></div><div style="--c:var(--lilac)"><b>Культура</b><span>Форматы контента по платформам, визуальные тренды, неписаные правила и табу</span></div><div style="--c:var(--sun)"><b>Бренд</b><span>Три варианта названия, пять слоганов на языке рынка, голос бренда</span></div><div style="--c:var(--blue-d)"><b>Рынок</b><span>Размер рынка, реальные конкуренты с ценами, свободные ниши</span></div><div style="--c:var(--mint)"><b>Экономика</b><span>Цены для трёх сегментов, каналы продаж с долями, юнит-экономика</span></div><div style="--c:#B8C2D9"><b>Юридический аудит</b><span>Обязательные шаги, риски и стоимость соответствия требованиям</span></div><div style="--c:var(--poppy)"><b>План и KPI</b><span>Три этапа на 90 дней с задачами, болью клиента и метриками</span></div></div><div class="example-cta"><p><b>Пример: приложение для IELTS из Казахстана выходит в ОАЭ</b>Готовый отчёт, чтобы увидеть формат до заполнения брифа.</p><a class="btn sun" href="#/example">Открыть пример</a></div></div></section><section class="band" id="pricing"><div class="wrap"><div class="band-head"><h2>Тарифы после беты</h2><p>Сейчас все три тарифа бесплатны. Цены начнут действовать только после официального запуска, и мы предупредим заранее.</p></div><div class="plans"><div class="plan-col"><div class="plan-name">Start</div><div><div class="plan-price">$0 <small>в бету</small></div><p class="plan-later">потом $19 в месяц</p></div><ul><li>1 целевой рынок</li><li>5 анализов в месяц</li><li>Отчёт и ИИ-ассистент</li><li>Поддержка по email</li></ul><a class="btn ghost" href="#/brief" data-plan="start">Попробовать бесплатно</a></div><div class="plan-col pop"><div class="plan-name">Growth<span class="plan-tag">Чаще выбирают</span></div><div><div class="plan-price">$0 <small>в бету</small></div><p class="plan-later">потом $49 в месяц</p></div><ul><li>До 5 целевых рынков</li><li>Безлимитные анализы</li><li>Пересборка бренда под рынок</li><li>Полная стратегия выхода</li><li>Приоритетная поддержка</li></ul><a class="btn" href="#/brief" data-plan="growth">Попробовать бесплатно</a></div><div class="plan-col"><div class="plan-name">Enterprise</div><div><div class="plan-price">$0 <small>в бету</small></div><p class="plan-later">потом $149 в месяц</p></div><ul><li>Безлимитные рынки</li><li>API-доступ</li><li>Персональный менеджер</li><li>Отчёты под вашим брендом</li><li>SLA и приоритетная очередь</li></ul><a class="btn ghost" href="#/brief" data-plan="enterprise">Попробовать бесплатно</a></div></div><div class="promises"><span>Без автосписаний после беты</span><span>Предупредим за 30 дней до запуска тарифов</span><span>Ранний доступ к новым функциям</span></div></div></section><section class="band fog"><div class="wrap"><div class="band-head"><h2>Почему сейчас бесплатно</h2><p>Globient — молодой проект. Чтобы анализ стал точнее, нам нужны реальные кейсы и честная обратная связь.</p></div><div class="why"><div><i style="background:var(--blue-d)"></i><h3>Учимся на реальных кейсах</h3><p>Каждый бриф показывает, где агенты ошибаются, а где попадают точно. Так мы настраиваем их под отрасли и страны.</p></div><div><i style="background:var(--sun)"></i><h3>Слушаем первых пользователей</h3><p>Нам важно понять, что действительно помогает, до того как просить за это деньги.</p></div><div><i style="background:var(--mint)"></i><h3>Данные остаются вашими</h3><p>Пароли хранятся в зашифрованном виде, отчёты видите только вы и те, кому вы дали ссылку.</p></div></div></div></section><section class="final"><div class="wrap"><h2>Проверьте, как ваш продукт будет звучать в другой стране</h2><a class="btn sun" href="#/brief">Начать анализ</a></div></section><footer class="foot"><div class="wrap"><span>© 2026 Globient. Проект о глокализации бизнеса Центральной Азии.</span><a href="#/reports">Мои отчёты</a><span>Отчёт — это рекомендации, а не юридическая консультация.</span></div></footer></main>
+
+<aside class="chat" id="chat" aria-label="ИИ-ассистент по отчёту" aria-hidden="true">
+  <div class="chat-head"><b>Вопрос по отчёту</b><button class="x" id="chatClose" aria-label="Закрыть">&times;</button></div>
+  <div class="chat-log" id="chatLog"></div>
+  <div class="chat-sugg" id="chatSugg"></div>
+  <form class="chat-form" id="chatForm">
+    <textarea class="in" id="chatInput" rows="1" placeholder="Например: какой бюджет нужен на первый месяц?" aria-label="Ваш вопрос"></textarea>
+    <button class="btn" type="button" id="chatSend">Спросить</button>
+  </form>
+</aside>
+
+<script>
+/*
+ * Globient — запасной генератор отчёта (fallback).
+ * Работает и в Node.js (require), и в браузере (window.GlobientFallback).
+ * Выдаёт отчёт ТОЙ ЖЕ структуры, что и ИИ, но собранный по правилам
+ * и небольшой базе знаний о рынках. Всегда помечен как демо-режим.
+ */
+(function (root, factory) {
+  if (typeof module === 'object' && module.exports) module.exports = factory();
+  else root.GlobientFallback = factory();
+})(typeof self !== 'undefined' ? self : this, function () {
+  'use strict';
+
+  var EN = [
+    ['{b}. Made with care, made for you.', '{b}. Сделано с заботой, сделано для тебя.'],
+    ['Small brand. Serious quality.', 'Маленький бренд. Серьёзное качество.'],
+    ['Crafted far away. Made for here.', 'Создано далеко. Сделано для здешней жизни.'],
+    ['Less noise. More {b}.', 'Меньше шума. Больше {b}.'],
+    ['Try it once. Keep it for good.', 'Попробуй один раз — останешься надолго.']
+  ];
+
+  var MARKETS = {
+    'США': { cur: 'USD', sym: '$', lang: 'английский', platforms: ['TikTok', 'Instagram', 'YouTube', 'Reddit'], market: 'Amazon', pay: 'карты, Apple Pay, Shop Pay, PayPal', data: 'законы штатов о данных (CCPA/CPRA в Калифорнии и др.), COPPA для детей до 13 лет', reg: 'регистрация LLC, EIN, налог с продаж по штатам (sales tax nexus)', rules: ['Отзывы и рейтинги решают почти всё: без 20–30 отзывов конверсия падает', 'Ценят быструю доставку и простой возврат без вопросов', 'Прямота в коммуникации: выгода в первой строке, без долгих вступлений'], taboos: ['Шутки на тему расы, религии и политики', 'Неподтверждённые медицинские и «эко» заявления (FTC штрафует)'], slogans: EN },
+    'Евросоюз': { cur: 'EUR', sym: '€', lang: 'английский и языки стран ЕС', platforms: ['Instagram', 'TikTok', 'YouTube', 'LinkedIn'], market: 'Amazon EU, Zalando, Allegro', pay: 'карты, SEPA, PayPal, Klarna', data: 'GDPR — согласие на cookies и обработку данных, право на удаление', reg: 'VAT OSS для онлайн-продаж, маркировка CE для товаров', rules: ['Покупатель ждёт локальный язык, а не только английский', 'Устойчивость и прозрачность состава — норма, а не преимущество', 'Право вернуть товар в течение 14 дней — обязательно'], taboos: ['Агрессивные таймеры и «тёмные паттерны» в продажах', 'Гринвошинг: размытые «эко» заявления запрещены директивой ЕС'], slogans: EN },
+    'Германия': { cur: 'EUR', sym: '€', lang: 'немецкий', platforms: ['Instagram', 'YouTube', 'TikTok', 'LinkedIn'], market: 'Amazon.de, Otto, Zalando', pay: 'PayPal, счёт (Kauf auf Rechnung), Klarna, карты', data: 'GDPR (DSGVO), обязательный Impressum на сайте', reg: 'Gewerbeanmeldung или GmbH/UG, VAT OSS, упаковочный закон VerpackG (регистрация LUCID)', rules: ['Точность и факты важнее эмоций: характеристики, сертификаты, гарантия', 'Без Impressum и политики конфиденциальности сайту не доверяют', 'Оплата по счёту после получения — привычный способ'], taboos: ['Преувеличения и «самый лучший» без доказательств — риск иска от конкурентов (Abmahnung)', 'Небрежный машинный перевод на немецкий'], slogans: [['{b}. Ehrlich gemacht.', '{b}. Сделано честно.'], ['Weniger Lärm. Mehr Qualität.', 'Меньше шума. Больше качества.'], ['Klein. Klar. Gut.', 'Небольшой. Понятный. Хороший.'], ['Von weit her – für deinen Alltag.', 'Издалека — для твоей повседневности.'], ['Einmal probieren. Dabeibleiben.', 'Попробуй один раз. Останься с нами.']] },
+    'Франция': { cur: 'EUR', sym: '€', lang: 'французский', platforms: ['Instagram', 'TikTok', 'YouTube', 'Snapchat'], market: 'Amazon.fr, Cdiscount, Vinted', pay: 'Carte Bancaire, PayPal, карты', data: 'GDPR и требования CNIL к cookies', reg: 'регистрация (micro-entreprise/SAS), VAT OSS, закон Тубона — французский язык в рекламе обязателен', rules: ['Реклама и упаковка должны быть на французском (закон Тубона)', 'Ценят эстетику, историю и вкус больше, чем скидки', 'Вежливое обращение на «vous» в официальной коммуникации'], taboos: ['Англицизмы вместо французского в рекламе', 'Навязчивые скидки — удешевляют бренд'], slogans: [['{b}, tout simplement.', 'Просто {b}.'], ['Moins de bruit, plus de qualité.', 'Меньше шума, больше качества.'], ['Venu de loin, pensé pour vous.', 'Пришло издалека, придумано для вас.'], ['Le bon choix, chaque jour.', 'Правильный выбор каждый день.'], ['Essayez-le une fois, gardez-le toujours.', 'Попробуйте раз — оставьте навсегда.']] },
+    'Великобритания': { cur: 'GBP', sym: '£', lang: 'английский (британский)', platforms: ['Instagram', 'TikTok', 'YouTube', 'LinkedIn'], market: 'Amazon.co.uk, Etsy, eBay', pay: 'карты, Apple Pay, PayPal, Klarna', data: 'UK GDPR и Data Protection Act 2018', reg: 'регистрация в Companies House, VAT при обороте выше порога, маркировка UKCA', rules: ['Сдержанный юмор и самоирония работают лучше пафоса', 'Британское написание (colour, favourite) — признак уважения', 'Покупатели проверяют отзывы на Trustpilot'], taboos: ['Американский пафос и громкие обещания', 'Неподтверждённые заявления — контролирует ASA'], slogans: EN },
+    'ОАЭ / Залив': { cur: 'AED', sym: 'AED ', lang: 'арабский и английский', platforms: ['Instagram', 'TikTok', 'Snapchat', 'YouTube'], market: 'Noon, Amazon.ae', pay: 'карты, Apple Pay, Tabby и Tamara (рассрочка), наличные при получении', data: 'PDPL ОАЭ (федеральный закон о персональных данных)', reg: 'лицензия во фри-зоне или на материке, VAT 5%, для еды — регистрация в муниципалитете', rules: ['Двуязычие: арабский + английский повышает доверие', 'Рамадан — главный сезон продаж и особый тон рекламы', 'Премиальная подача и сервис важнее низкой цены'], taboos: ['Алкоголь, свинина, откровенные образы в рекламе', 'Неуважительное использование религиозных символов'], slogans: [['{b}… جودة تستحقها', '{b}… качество, которого ты достоин'], ['صُنع بعناية من أجلك', 'Сделано с заботой для тебя'], ['بساطة تصنع الفرق', 'Простота, которая меняет всё'], ['ثقة تبدأ من التجربة الأولى', 'Доверие начинается с первого опыта'], ['اختيارك الذكي كل يوم', 'Твой умный выбор каждый день']] },
+    'Китай': { cur: 'CNY', sym: '¥', lang: 'китайский (упрощённый)', platforms: ['Douyin', 'Xiaohongshu (RED)', 'WeChat', 'Bilibili'], market: 'Tmall Global, JD.com, Pinduoduo', pay: 'Alipay, WeChat Pay', data: 'PIPL — локализация данных и согласие пользователей', reg: 'для онлайна — кросс-бордер через Tmall Global/JD; для сайта — лицензия ICP', rules: ['Xiaohongshu — главный источник доверия: отзывы KOC важнее рекламы', 'Покупатель ждёт мгновенный ответ в чате магазина', 'Красивая подарочная упаковка влияет на решение'], taboos: ['Число 4 в ценах и количестве', 'Неверные карты и политически чувствительные темы'], slogans: [['{b}，用心为你', '{b} — с душой для тебя'], ['简单，却不平凡', 'Просто, но не обыденно'], ['好品质，看得见', 'Качество, которое видно'], ['每一天，更好一点', 'Каждый день — чуть лучше'], ['试一次，就会爱上', 'Попробуй раз — и полюбишь']] },
+    'Япония': { cur: 'JPY', sym: '¥', lang: 'японский', platforms: ['X (Twitter)', 'Instagram', 'LINE', 'YouTube'], market: 'Rakuten, Amazon.co.jp', pay: 'карты, конбини-оплата, PayPay', data: 'APPI (закон о защите персональной информации)', reg: 'регистрация KK/GK или импортёр-партнёр, обозначение по закону о торговле (特定商取引法)', rules: ['Безупречная аккуратность: упаковка, сроки, ответы', 'Подробные инструкции и FAQ на японском', 'Доверие строится медленно, но держится годами'], taboos: ['Число 4 и 9 в подарочных наборах', 'Небрежный перевод и ошибки в иероглифах'], slogans: [['{b}、まっすぐな品質。', '{b} — честное качество.'], ['毎日に、ちょうどいい。', 'Как раз для каждого дня.'], ['遠くから、あなたのそばへ。', 'Издалека — к тебе.'], ['シンプルだから、続けられる。', 'Просто — поэтому надолго.'], ['まずは一度、お試しください。', 'Для начала попробуйте один раз.']] },
+    'Южная Корея': { cur: 'KRW', sym: '₩', lang: 'корейский', platforms: ['Instagram', 'YouTube', 'Naver Blog', 'KakaoTalk'], market: 'Coupang, Naver Smart Store, 29CM, Musinsa', pay: 'KakaoPay, Naver Pay, Toss, карты', data: 'PIPA — один из самых строгих законов о данных', reg: 'регистрация бизнеса или кросс-бордер через Coupang/Naver, KC-сертификация для ряда товаров', rules: ['Отзывы с фото на Naver и Coupang решают покупку', 'Тренды меняются за недели: важна скорость', 'Эстетика «깔끔» — чисто, аккуратно, минимально'], taboos: ['Красные чернила для имён', 'Неточная карта (Восточное море)'], slogans: [['{b}, 진심을 담다', '{b} — с искренностью'], ['작지만 확실한 행복', 'Маленькое, но настоящее счастье'], ['매일이 조금 더 특별하게', 'Чтобы каждый день был чуть особеннее'], ['멀리서 온, 나를 위한 선택', 'Выбор для меня, пришедший издалека'], ['한 번 써보면 알게 될 거예요', 'Попробуешь раз — поймёшь']] },
+    'Бразилия': { cur: 'BRL', sym: 'R$', lang: 'португальский (бразильский)', platforms: ['Instagram', 'WhatsApp', 'TikTok', 'YouTube'], market: 'Mercado Livre, Shopee, Amazon.com.br', pay: 'Pix, boleto, рассрочка по карте (parcelado)', data: 'LGPD', reg: 'CNPJ, высокие импортные пошлины, программа Remessa Conforme для кросс-бордера', rules: ['WhatsApp — главный канал продаж и поддержки', 'Рассрочка без процентов (parcelado sem juros) ожидаема', 'Тёплый, дружеский тон и юмор'], taboos: ['Высокомерный «европейский» тон', 'Жест «OK» пальцами'], slogans: [['{b}: feito com cuidado pra você', '{b}: сделано с заботой для тебя'], ['Menos barulho, mais qualidade', 'Меньше шума, больше качества'], ['De longe, pertinho de você', 'Издалека, но совсем рядом с тобой'], ['Seu dia a dia merece mais', 'Твоя повседневность заслуживает большего'], ['Experimenta. Depois a gente conversa.', 'Попробуй. Потом поговорим.']] },
+    'Индия': { cur: 'INR', sym: '₹', lang: 'английский и хинди', platforms: ['Instagram', 'YouTube', 'WhatsApp', 'LinkedIn'], market: 'Amazon.in, Flipkart, Meesho', pay: 'UPI, карты, наложенный платёж (COD)', data: 'DPDP Act 2023', reg: 'регистрация компании, GST, IEC для импорта', rules: ['Очень чувствительны к цене: ценность за деньги — главный аргумент', 'Наложенный платёж всё ещё популярен вне мегаполисов', 'Региональные языки расширяют охват'], taboos: ['Говядина в продуктах и рекламе', 'Неуважение к религиозным символам'], slogans: EN },
+    'Турция': { cur: 'TRY', sym: '₺', lang: 'турецкий', platforms: ['Instagram', 'TikTok', 'YouTube', 'X (Twitter)'], market: 'Trendyol, Hepsiburada, Amazon.com.tr', pay: 'карты с рассрочкой (taksit), Troy', data: 'KVKK', reg: 'регистрация компании, VERBİS для обработки данных, таможенные пошлины', rules: ['Рассрочка (taksit) — стандарт ожиданий', 'Цены быстро меняются из-за инфляции — нужна гибкая ценовая политика', 'Семья и гостеприимство — сильные темы в рекламе'], taboos: ['Политические темы', 'Неуважение к национальным символам'], slogans: [['{b}: özenle, senin için', '{b}: с заботой, для тебя'], ['Az gürültü, çok kalite', 'Меньше шума, больше качества'], ['Uzaklardan, hayatının içine', 'Издалека — прямо в твою жизнь'], ['Her gün biraz daha iyi', 'Каждый день чуть лучше'], ['Bir kez dene, sonra vazgeçemezsin', 'Попробуй раз — и уже не откажешься']] },
+    'Мексика': { cur: 'MXN', sym: 'MX$', lang: 'испанский (мексиканский)', platforms: ['Facebook', 'Instagram', 'TikTok', 'WhatsApp'], market: 'Mercado Libre, Amazon.com.mx', pay: 'карты, OXXO (наличные), Mercado Pago, рассрочка (meses sin intereses)', data: 'закон о защите персональных данных (LFPDPPP)', reg: 'RFC, требования NOM к маркировке товаров', rules: ['Оплата наличными через OXXO расширяет аудиторию', 'Тёплый, семейный тон', 'Рассрочка meses sin intereses повышает средний чек'], taboos: ['Путать мексиканский испанский с испанским из Испании', 'Стереотипы о мексиканской культуре'], slogans: [['{b}: hecho con cariño para ti', '{b}: сделано с любовью для тебя'], ['Menos ruido, más calidad', 'Меньше шума, больше качества'], ['De lejos, pero hecho para aquí', 'Издалека, но сделано для здешних'], ['Tu día a día merece más', 'Твои будни заслуживают большего'], ['Pruébalo una vez y te quedas', 'Попробуй раз — и останешься']] },
+    'Индонезия': { cur: 'IDR', sym: 'Rp', lang: 'индонезийский', platforms: ['TikTok', 'Instagram', 'YouTube', 'WhatsApp'], market: 'Shopee, Tokopedia, Lazada', pay: 'e-wallet (GoPay, OVO, DANA), QRIS, банковский перевод', data: 'Закон о защите персональных данных (UU PDP 2022)', reg: 'для еды и косметики — BPOM, обязательная халяль-сертификация (BPJPH) для многих категорий', rules: ['TikTok Shop и лайв-стримы — ключевой канал продаж', 'Халяль-статус важен для большинства покупателей', 'Очень мобильная аудитория: всё должно работать со смартфона'], taboos: ['Неуважение к исламским нормам', 'Использование левой руки в визуале передачи товара'], slogans: [['{b}, dibuat dengan sepenuh hati', '{b} — сделано от всего сердца'], ['Sederhana, tapi berkualitas', 'Просто, но качественно'], ['Dari jauh, untuk keseharianmu', 'Издалека — для твоих будней'], ['Setiap hari jadi lebih baik', 'Каждый день становится лучше'], ['Coba sekali, pasti ketagihan', 'Попробуй раз — точно подсядешь']] }
+  };
+  var DEFAULT_MARKET = { cur: 'USD', sym: '$', lang: 'английский', platforms: ['Instagram', 'TikTok', 'YouTube'], market: 'крупнейший местный маркетплейс', pay: 'карты и местные электронные кошельки', data: 'местный закон о персональных данных', reg: 'регистрация бизнеса и налоговый учёт в стране', rules: ['Изучите, какие отзывы и площадки читают местные покупатели', 'Переведите всё силами носителя языка'], taboos: ['Темы религии и политики в рекламе'], slogans: EN };
+
+  function kind(ind) {
+    ind = (ind || '').toLowerCase();
+    if (/saas|програм|финтех|edtech|образ|медиа/.test(ind)) return 'digital';
+    if (/питан|напит|мода|одежд|e-commerce|ретейл|производ/.test(ind)) return 'goods';
+    return 'service';
+  }
+
+  function cut(s, n) { s = String(s || '').trim(); return s.length > n ? s.slice(0, n - 1).trim() + '…' : s; }
+  function firstWord(s) { return String(s || 'Brand').split(/\s+/)[0]; }
+
+  function build(brief) {
+    brief = brief || {};
+    var co = brief.company || 'Ваша компания';
+    var org = brief.origin || 'ваша страна';
+    var tgt = brief.target || 'целевой рынок';
+    var ind = brief.industry || 'ваша отрасль';
+    var desc = brief.product || 'ваш продукт';
+    var aud = brief.audience || 'ваша аудитория';
+    var segs = (brief.segments || []).join(', ') || 'выбранный сегмент';
+    var comps = (brief.competitors || '').split(/[,;]+/).map(function (c) { return c.trim(); }).filter(Boolean);
+    var m = MARKETS[tgt] || DEFAULT_MARKET;
+    var k = kind(ind);
+    var fw = firstWord(co);
+
+    var dist = k === 'digital'
+      ? [['Собственный сайт и пробный период', 45, 'Прямой контакт с пользователем и полные данные о воронке'], ['Магазины приложений и каталоги (' + (m.market) + ')', 20, 'Дают доверие и поисковый трафик'], ['Партнёрства и интеграции', 25, 'Быстрый доступ к готовой аудитории'], ['Прямые продажи и вебинары', 10, 'Для крупных клиентов и B2B']]
+      : k === 'goods'
+        ? [['Маркетплейсы (' + m.market + ')', 40, 'Там уже есть покупатели и доверие к оплате и доставке'], ['Собственный интернет-магазин', 30, 'Выше маржа, своя база клиентов'], ['Локальные магазины и партнёры', 20, 'Покупатель может увидеть товар вживую'], ['Ярмарки и pop-up', 10, 'Первые отзывы и контент']]
+        : [['Прямые продажи и рекомендации', 40, 'В услугах доверие решает всё'], ['Партнёры и агрегаторы', 40, 'Чужая аудитория без больших затрат'], ['Онлайн-площадки и каталоги', 20, 'Поиск и отзывы']];
+
+    var report = {
+      meta: { company: co, origin: org, target: tgt, industry: ind, goals: brief.goals || [], createdAt: new Date().toISOString(), mode: 'fallback', model: 'Globient Rules Engine', sources: [], warnings: ['Это запасной отчёт: ИИ сейчас недоступен, поэтому он собран по правилам и общей базе знаний о рынке «' + tgt + '». Цифры — ориентиры, их нужно проверить. Подключите ключ Gemini, чтобы получить настоящий анализ.'] },
+      overview: {
+        verdict: co + ' может выйти на рынок «' + tgt + '», если сначала проверит спрос на небольшом тесте и адаптирует подачу под местную аудиторию.',
+        keyInsight: 'Главное для «' + tgt + '»: ' + m.rules[0].charAt(0).toLowerCase() + m.rules[0].slice(1) + '.',
+        usp: cut(desc, 160) + ' — для аудитории «' + segs + '» на рынке «' + tgt + '».',
+        profile: co + ' работает в сфере «' + ind + '» и выходит из «' + org + '» на «' + tgt + '». Продукт: ' + cut(desc, 220),
+        scores: { attractiveness: 7, attractivenessNote: 'Оценка по общей картине рынка, без живых данных', readiness: 55, readinessNote: 'Нужно адаптировать язык, цены и юридическую часть', competition: 'средняя', competitionNote: comps.length ? 'Указано конкурентов: ' + comps.length : 'Конкуренты не указаны', entryWindow: '3–4 месяца', entryWindowNote: 'Срок на юридику, перевод и тест' },
+        risks: [{ risk: 'Перевод звучит неестественно', mitigation: 'Проверить тексты у носителя языка (' + m.lang + ')' }, { risk: 'Нарушение правил о данных: ' + m.data, mitigation: 'Политика конфиденциальности и согласие на cookies до запуска' }, { risk: 'Цена не попадает в ожидания', mitigation: 'Тест двух цен на первых 100 посетителях' }]
+      },
+      market: {
+        size: 'Нет живых данных', growth: 'Нет живых данных', sizeNote: 'В запасном режиме размер рынка не считается. Включите ИИ с поиском, чтобы получить цифры с источниками.',
+        competitors: (comps.length ? comps : ['Крупный местный игрок', 'Международный бренд', 'Нишевый локальный бренд']).slice(0, 5).map(function (c) { return { name: c, positioning: 'Уточнить', price: 'Уточнить в ' + m.cur, channel: 'Уточнить', weakness: 'Изучить отзывы покупателей' }; }),
+        niches: [{ title: 'Продукт с понятной историей происхождения', why: 'Иностранный бренд с честной историей выделяется среди безликих предложений' }, { title: 'Сегмент «' + segs + '»', why: 'Узкий фокус дешевле в продвижении, чем широкий охват' }]
+      },
+      audience: {
+        persona: { name: 'Основной клиент', age: segs, description: cut(aud, 260), buyingProcess: 'Видит продукт в ' + m.platforms[0] + ', читает отзывы, сравнивает цену и покупает, если понятна выгода и легко оплатить (' + m.pay + ').' },
+        pains: [{ pain: 'Не доверяет незнакомому иностранному бренду', trigger: 'Нет отзывов на местном языке', howToUse: 'Собрать первые 20–30 отзывов через тестовые продажи' }, { pain: 'Боится, что продукт не подойдёт', trigger: 'Нет понятных условий возврата', howToUse: 'Простая гарантия возврата и пробный формат' }, { pain: 'Неудобная оплата или доставка', trigger: 'Нет привычного способа оплаты', howToUse: 'Подключить: ' + m.pay }]
+      },
+      culture: {
+        formats: m.platforms.slice(0, 3).map(function (p, i) { return { platform: p, format: ['Короткое видео о том, как продукт решает одну задачу', 'Закулисье: как создаётся продукт', 'Отзыв реального клиента'][i], idea: 'Снять 3 варианта и оставить тот, у которого выше досмотры' }; }),
+        aesthetics: [{ trend: 'Чистый минимализм', howToApply: 'Меньше текста на упаковке и баннерах, один главный посыл' }, { trend: 'Реальные люди вместо стоковых фото', howToApply: 'Снимать клиентов и команду' }],
+        unwrittenRules: m.rules,
+        taboos: m.taboos
+      },
+      brand: {
+        naming: [{ name: co, meaning: 'Оригинальное название', why: 'Сохраняет узнаваемость', check: 'Проверить произношение и смысл на языке: ' + m.lang }, { name: fw + ' Studio', meaning: 'Студия, мастерская', why: 'Звучит как небольшой качественный бренд', check: 'Проверить свободен ли домен и товарный знак' }, { name: 'The ' + fw, meaning: 'Короткая международная форма', why: 'Легко запомнить и написать', check: 'Проверить конфликт с местными брендами' }],
+        slogans: m.slogans.map(function (s) { return { text: s[0].replace(/\{b\}/g, co), translation: s[1].replace(/\{b\}/g, co), why: 'Шаблон для языка рынка. Проверьте у носителя.' }; }),
+        tone: { archetype: 'Знающий друг', description: 'Тёплый, понятный, без пафоса и канцелярита.', do: ['Говорить о пользе в первой фразе', 'Использовать живые примеры'], dont: ['Обещать «лучший в мире»', 'Дословно переводить русские фразы'], examples: ['Мы сделали это проще.', 'Попробуйте — и решите сами.'] },
+        adaptation: [{ element: 'Язык', current: 'Русский', adapted: m.lang }, { element: 'Оплата', current: 'Местные способы', adapted: m.pay }, { element: 'Каналы', current: 'Текущие соцсети', adapted: m.platforms.join(', ') }]
+      },
+      economics: {
+        currency: m.cur,
+        positioning: [{ segment: 'Масс-маркет', positioning: 'Доступность и объём', price: 'На 15–25% ниже медианы рынка', rationale: 'Быстрый старт, но низкая маржа' }, { segment: 'Средний+', positioning: 'Качество и удобство', price: 'Медиана рынка ±10%', rationale: 'Баланс маржи и спроса' }, { segment: 'Премиум', positioning: 'История и ограниченность', price: 'На 30–50% выше медианы', rationale: 'Нужен сильный бренд и отзывы' }],
+        recommended: { segment: 'Средний+', why: 'Новому бренду проще конкурировать качеством и историей, чем самой низкой ценой.' },
+        distribution: dist.map(function (d) { return { channel: d[0], share: d[1], why: d[2] }; }),
+        priceMatrix: [{ product: 'Пробный формат', oneTime: 'Ниже медианы', subscription: '—', role: 'Вход для новых клиентов' }, { product: 'Основной продукт', oneTime: 'Медиана рынка', subscription: 'Скидка 10–15%', role: 'Основная выручка' }, { product: 'Премиум-версия', oneTime: 'Выше медианы на 30%+', subscription: '—', role: 'Повышает ценность бренда' }],
+        unitEconomics: [{ metric: 'Себестоимость', value: 'Рассчитать', note: 'Включите доставку, пошлины и комиссии площадок' }, { metric: 'Целевая маржа', value: '50–60%', note: 'Ориентир для цифровых и брендовых товаров' }, { metric: 'LTV / CAC', value: 'не ниже 3', note: 'Иначе реклама будет в минус' }]
+      },
+      legal: {
+        summary: 'Основные требования рынка «' + tgt + '»: ' + m.reg + '. Защита данных: ' + m.data + '.',
+        steps: [{ title: 'Регистрация бизнеса или партнёр', detail: m.reg, cost: 'Уточнить', time: '2–6 недель', priority: 'обязательно' }, { title: 'Защита персональных данных', detail: m.data, cost: 'от 0 при самостоятельном оформлении', time: '1–2 недели', priority: 'обязательно' }, { title: 'Локализация договоров и оферты', detail: 'Условия продажи и возврата на языке рынка', cost: 'Уточнить', time: '1–2 недели', priority: 'рекомендуется' }],
+        risks: [{ risk: 'Штраф за нарушение правил о данных', consequence: 'Штраф и блокировка рекламы', prevention: 'Политика конфиденциальности и баннер cookies' }],
+        costs: [{ item: 'Юрист на рынке', oneTime: 'Уточнить', yearly: '—', time: '2–4 недели' }],
+        disclaimer: 'Это не юридическая консультация. Перед запуском проверьте требования у юриста на целевом рынке.'
+      },
+      roadmap: {
+        stages: [
+          { title: 'Подготовка', period: 'Дни 1–30', goal: 'Понять клиента и подготовить продукт', tasks: ['10 интервью с людьми из сегмента «' + segs + '»', 'Перевод сайта и материалов носителем (' + m.lang + ')', 'Подключить оплату: ' + m.pay, 'Политика конфиденциальности по ' + m.data], pain: 'Недоверие к новому бренду', result: 'Готовый к продаже продукт на языке рынка' },
+          { title: 'Пилот', period: 'Дни 31–60', goal: 'Проверить спрос и цену', tasks: ['Запустить рекламу в ' + m.platforms[0] + ' с малым бюджетом', 'Тест двух цен и двух посылов', 'Собрать первые 20 отзывов'], pain: 'Страх неудачной покупки', result: 'Понятно, какой посыл и цена работают' },
+          { title: 'Рост', period: 'Дни 61–90', goal: 'Масштабировать то, что сработало', tasks: ['Увеличить бюджет на лучший канал', 'Выйти на ' + m.market, 'Запустить реферальную программу'], pain: 'Нужна уверенность в стабильном качестве', result: 'Стабильные продажи и план на следующий квартал' }
+        ]
+      },
+      kpi: [{ metric: 'Интервью с клиентами', target: '10', how: 'Таблица заметок', why: 'Без них позиционирование — догадка' }, { metric: 'Конверсия сайта в покупку', target: '1,5–3%', how: 'Аналитика сайта', why: 'Показывает, работает ли посыл' }, { metric: 'Отзывы', target: '20+', how: 'Площадки и сайт', why: 'Главный фактор доверия' }, { metric: 'LTV / CAC', target: '≥ 3', how: 'Расходы на рекламу ÷ новые клиенты', why: 'Окупаемость роста' }]
+    };
+    return report;
+  }
+
+  var HINTS = {
+    product: ['Мобильное приложение для подготовки к IELTS с ИИ-проверкой эссе и устной речи. Подписка 2 990 ₸ в месяц, 4 000 активных пользователей в Казахстане.', 'Бренд одежды в стиле казахского орнамента в современном крое: худи, футболки, шопперы. Продаём в Instagram и на Kaspi, средний чек 18 000 ₸.', 'Натуральный перекус из курта и сухофруктов без сахара. Производство в Караганде, 6 вкусов, продаём в кофейнях и онлайн.'],
+    audience: ['Школьники и студенты 16–24 лет, которые готовятся к поступлению за рубеж. Боятся не набрать балл, мало времени и денег на репетитора. Решение принимают вместе с родителями.', 'Молодые люди 18–30 лет, которые следят за стритвир-трендами и хотят выделяться. Покупают через Instagram, ценят ограниченные выпуски.', 'Люди 25–40 лет, следят за питанием, ищут полезные перекусы без сахара. Покупают в кофейнях и онлайн, читают состав.']
+  };
+
+  return { build: build, MARKETS: MARKETS, HINTS: HINTS };
+});
+
+</script>
+<script>
+/* Globient — пример готового отчёта (для показа без ключа и без ожидания).
+   Кейс из исследовательской работы: EdTech-приложение, Казахстан → ОАЭ.
+   Цифры — ориентировочные оценки для демонстрации формата. */
+(function (root, factory) {
+  if (typeof module === 'object' && module.exports) module.exports = factory();
+  else root.GlobientExample = factory();
+})(typeof self !== 'undefined' ? self : this, function () {
+  'use strict';
+  var brief = {
+    company: 'Bilim Speak', origin: 'Казахстан', target: 'ОАЭ / Залив', industry: 'Образование / EdTech',
+    product: 'Мобильное приложение для подготовки к IELTS: ИИ проверяет эссе и устную речь по критериям экзамена за 30 секунд. Подписка 2 990 ₸ в месяц, 4 000 активных пользователей в Казахстане.',
+    segments: ['Люди 18–30 лет', 'Родители и семьи'], audience: 'Школьники 16–19 лет и студенты, которые поступают в вузы Великобритании, Канады и Австралии. Платят часто родители.',
+    competitors: 'Magoosh, IELTS Ready (British Council), репетиторы', goals: ['Полная стратегия', 'Ценообразование']
+  };
+  var report = {
+    meta: { company: brief.company, origin: brief.origin, target: brief.target, industry: brief.industry, goals: brief.goals, createdAt: '2026-11-20T10:00:00Z', mode: 'example', model: 'Пример отчёта', sources: [], warnings: ['Это пример отчёта для демонстрации. Цифры в нём ориентировочные. Чтобы получить анализ своего проекта со свежими данными, заполните бриф.'] },
+    overview: {
+      verdict: 'Выходить стоит, но не на всех сразу: начните с экспатских семей Дубая и Шарджи, которые готовят детей к поступлению в британские вузы. Первые 3 месяца — продажи через школы и родительские сообщества, а не через рекламу.',
+      keyInsight: 'В ОАЭ подготовку к IELTS оплачивает родитель, а не ученик. Продавать нужно спокойствие родителя: еженедельный отчёт о прогрессе ребёнка ценится выше, чем сама проверка эссе.',
+      usp: 'Оценка эссе и речи по критериям IELTS за 30 секунд и еженедельный отчёт родителю — дешевле одного часа репетитора в месяц.',
+      profile: 'Bilim Speak — небольшая команда из Казахстана с работающим продуктом и 4 000 пользователей. Для родителя в Дубае это «умный тренажёр», который заменяет часть занятий с репетитором и показывает, растёт ли балл.',
+      scores: { attractiveness: 8, attractivenessNote: 'Большой спрос на IELTS среди экспатов и высокая платёжеспособность семей', readiness: 62, readinessNote: 'Продукт готов, но нужны английский интерфейс, оплата в AED и отчёт для родителей', competition: 'средняя', competitionNote: 'Много курсов и репетиторов, но мало дешёвых ИИ-тренажёров с отчётами', entryWindow: 'январь–март 2027', entryWindowNote: 'Пик подготовки перед весенними дедлайнами вузов и летними экзаменами' },
+      risks: [
+        { risk: 'Родители не доверяют приложению из незнакомой страны', mitigation: 'Пилоты в 2–3 частных школах и отзывы учителей на английском' },
+        { risk: 'Оценка ИИ расходится с реальным баллом', mitigation: 'Показывать диапазон балла и раз в месяц сверять с пробным тестом' },
+        { risk: 'Требования к онлайн-образованию и персональным данным детей', mitigation: 'Согласие родителя при регистрации, хранение данных по PDPL ОАЭ' }
+      ]
+    },
+    market: {
+      size: '≈ 120–180 тыс. тестов IELTS в год (оценка)', growth: '≈ 5–8% в год (оценка)', sizeNote: 'Оценка по числу экспатских школьников и студентов в ОАЭ. Перед решениями проверьте данные British Council и IDP.',
+      competitors: [
+        { name: 'IELTS Ready (British Council)', positioning: 'Официальная подготовка', price: 'бесплатно / премиум ≈ 180 AED', channel: 'Сайт British Council', weakness: 'Нет быстрой проверки речи и отчёта родителю' },
+        { name: 'Magoosh IELTS', positioning: 'Видеокурс', price: '≈ 400–500 AED за 6 мес.', channel: 'Онлайн', weakness: 'Американский, мало практики речи' },
+        { name: 'Учебные центры (Eton Institute и др.)', positioning: 'Групповые курсы', price: '≈ 1 500–3 500 AED за курс', channel: 'Офлайн, Дубай', weakness: 'Дорого и нужно ездить' },
+        { name: 'Частные репетиторы', positioning: 'Индивидуальные занятия', price: '≈ 150–300 AED за час', channel: 'Сарафан, Facebook-группы', weakness: 'Цена и нет объективной оценки прогресса' }
+      ],
+      niches: [
+        { title: 'Тренажёр между занятиями с репетитором', why: 'Репетитор дорогой, а практика нужна каждый день. Продукт дополняет, а не заменяет его.' },
+        { title: 'Отчёт для родителей', why: 'Никто из конкурентов не показывает родителю, вырос ли балл за неделю.' },
+        { title: 'Пакеты для частных школ', why: 'Школы хотят повысить результаты выпускников и готовы платить за весь класс.' }
+      ]
+    },
+    audience: {
+      persona: { name: 'Прия, мама Арнава', age: '42 года, Дубай, семья из Индии', description: 'Работает в банке, сын в 11 классе британской школы. Цель — Университет Манчестера, нужен IELTS 7.0. Уже платит репетитору 250 AED в час дважды в неделю.', buyingProcess: 'Узнаёт о продукте в WhatsApp-чате родителей класса, спрашивает мнение учителя, пробует бесплатную неделю и платит картой или через Tabby.' },
+      pains: [
+        { pain: 'Не понимает, есть ли прогресс', trigger: 'После очередного счёта от репетитора', howToUse: 'Еженедельный отчёт родителю с баллом по 4 критериям IELTS' },
+        { pain: 'Подготовка слишком дорогая', trigger: 'Когда считает расходы на семестр', howToUse: 'Цена месяца ниже одного часа репетитора' },
+        { pain: 'Сын стесняется говорить по-английски', trigger: 'Перед пробным Speaking-тестом', howToUse: 'Тренировка речи с ИИ без чужих глаз' },
+        { pain: 'Мало времени из-за школы и кружков', trigger: 'Вечером в будни', howToUse: 'Задания по 15 минут с телефона' }
+      ]
+    },
+    culture: {
+      formats: [
+        { platform: 'Instagram Reels', format: '«Было / стало» эссе', idea: 'Эссе на 5.5 и то же эссе на 7.0 после правок ИИ за 30 секунд' },
+        { platform: 'TikTok', format: 'Speaking-челлендж', idea: 'Ученик отвечает на вопрос Part 2, ИИ сразу ставит балл' },
+        { platform: 'WhatsApp', format: 'Пост для родительских чатов', idea: 'Короткое сообщение со ссылкой на бесплатную неделю и отчёт-образец' },
+        { platform: 'LinkedIn', format: 'Кейс для школ', idea: 'Пилот в школе: средний балл класса вырос на 0.5 за 8 недель' }
+      ],
+      aesthetics: [
+        { trend: 'Чистый «британский» стиль', howToApply: 'Белый фон, синий и красный акценты, сдержанные шрифты' },
+        { trend: 'Реальные ученики в кадре', howToApply: 'Снимать учеников разных национальностей' },
+        { trend: 'Двуязычные креативы', howToApply: 'Английский основной, арабский в рекламе для эмиратских семей' }
+      ],
+      unwrittenRules: [
+        'Рекомендация в родительском WhatsApp-чате весит больше любой рекламы',
+        'Скидки и акции ждут на Рамадан и Back to School в конце августа',
+        'Пятница и суббота — выходные, рассылки лучше отправлять в воскресенье вечером',
+        'Премиальная подача и быстрые ответы поддержки важнее низкой цены'
+      ],
+      taboos: [
+        'Сравнивать учеников по национальности или религии',
+        'Обещать гарантированный балл: это вызывает недоверие',
+        'Рекламные ролики с музыкой во время Рамадана в дневное время'
+      ]
+    },
+    brand: {
+      naming: [
+        { name: 'Bilim Speak', meaning: 'Сохраняем «bilim» — «знание» по-казахски', why: 'Короткое, легко произносится на английском', check: 'Свободен ли домен .ae и товарный знак в ОАЭ' },
+        { name: 'Band Up', meaning: '«Поднять band» — балл IELTS', why: 'Сразу понятно, что продукт про рост балла', check: 'Похожие названия в App Store' },
+        { name: 'Score Seven', meaning: 'Цель большинства — 7.0', why: 'Конкретное обещание цели, а не гарантии', check: 'Не воспринимается ли как гарантия балла' }
+      ],
+      slogans: [
+        { text: 'Know their band. Every week.', translation: 'Знайте балл ребёнка. Каждую неделю.', why: 'Говорит с родителем о его главной боли' },
+        { text: 'Practise like it’s test day.', translation: 'Тренируйся, как на экзамене.', why: 'Для учеников: реалистичная практика' },
+        { text: 'Less tutoring hours. More band score.', translation: 'Меньше часов с репетитором. Выше балл.', why: 'Экономия денег без отказа от результата' },
+        { text: 'Your essay, scored in 30 seconds.', translation: 'Твоё эссе с оценкой за 30 секунд.', why: 'Конкретная и проверяемая выгода' },
+        { text: 'خطوة أقرب إلى جامعتك', translation: 'На шаг ближе к твоему университету', why: 'Для эмиратских семей на арабском' }
+      ],
+      tone: { archetype: 'Наставник', description: 'Спокойный и уверенный, как хороший учитель: объясняет, хвалит за прогресс, не пугает экзаменом.', do: ['Показывать цифры прогресса', 'Говорить с родителем на «вы»', 'Давать короткие советы'], dont: ['Обещать гарантированный балл', 'Шутить над ошибками ученика', 'Перегружать терминами'], examples: ['Great progress: +0.5 in Coherence this week. (Отличный прогресс: +0.5 за связность на этой неделе.)', 'Try this Part 2 question tonight. (Попробуй этот вопрос Part 2 сегодня вечером.)', 'Your weekly report is ready. (Ваш еженедельный отчёт готов.)'] },
+      adaptation: [
+        { element: 'Язык', current: 'Русский и казахский', adapted: 'Английский, арабский в рекламе' },
+        { element: 'Кому продаём', current: 'Ученику', adapted: 'Родителю и школе' },
+        { element: 'Обещание', current: 'Удобная подготовка', adapted: 'Видимый рост балла каждую неделю' },
+        { element: 'Оплата', current: 'Kaspi', adapted: 'Apple Pay, карты, Tabby' },
+        { element: 'Главный экран', current: 'Список заданий', adapted: 'Текущий балл и цель' }
+      ]
+    },
+    economics: {
+      currency: 'AED',
+      positioning: [
+        { segment: 'Масс-маркет', positioning: 'Только тренажёр', price: '49 AED в месяц', rationale: 'Конкурирует с бесплатными ресурсами, низкая маржа' },
+        { segment: 'Средний+', positioning: 'Тренажёр и отчёт родителю', price: '99 AED в месяц', rationale: 'Дешевле часа репетитора, понятная ценность для родителя' },
+        { segment: 'Премиум', positioning: 'Плюс разбор речи с живым экзаменатором', price: '349 AED в месяц', rationale: 'Для семей, которым нужен 7.5+' }
+      ],
+      recommended: { segment: 'Средний+', why: 'Родители в ОАЭ готовы платить за прозрачность, а 99 AED — меньше половины часа репетитора.' },
+      distribution: [
+        { channel: 'Частные школы (пакеты на класс)', share: 40, why: 'Один договор даёт 30–100 учеников' },
+        { channel: 'Родительские чаты и рефералы', share: 30, why: 'Главный канал доверия в ОАЭ' },
+        { channel: 'Instagram и TikTok реклама', share: 20, why: 'Охват учеников и проверка посылов' },
+        { channel: 'App Store и Google Play', share: 10, why: 'Поисковый трафик по запросу IELTS' }
+      ],
+      priceMatrix: [
+        { product: 'Бесплатная неделя', oneTime: '0 AED', subscription: '—', role: 'Вход и первый отчёт родителю' },
+        { product: 'Monthly', oneTime: '99 AED', subscription: '3 месяца за 249 AED', role: 'Основной тариф' },
+        { product: 'Premium Speaking', oneTime: '349 AED', subscription: '—', role: 'Повышает средний чек' },
+        { product: 'Школьный пакет', oneTime: '—', subscription: '≈ 60 AED за ученика в месяц', role: 'Объём и доверие' }
+      ],
+      unitEconomics: [
+        { metric: 'Средний чек', value: '≈ 95 AED в месяц', note: 'С учётом школьных скидок' },
+        { metric: 'Себестоимость ИИ', value: '≈ 3–5 AED на ученика в месяц', note: 'Проверки эссе и речи' },
+        { metric: 'Комиссии магазинов и оплаты', value: '≈ 15–30%', note: 'Оплата на сайте выгоднее, чем в App Store' },
+        { metric: 'CAC', value: '≈ 60–90 AED', note: 'Через рекламу; через школы ниже' },
+        { metric: 'LTV', value: '≈ 300–400 AED', note: 'Средняя подготовка 3–4 месяца' }
+      ]
+    },
+    legal: {
+      summary: 'Для продажи онлайн-подписки в ОАЭ нужна лицензия компании (проще всего во фри-зоне) и соблюдение закона о персональных данных. Отдельно уточните, нужна ли лицензия KHDA, если будете работать со школами Дубая.',
+      steps: [
+        { title: 'Лицензия компании во фри-зоне', detail: 'Например, IFZA, Meydan или Dubai Silicon Oasis, вид деятельности «e-learning»', cost: '≈ 12 000–20 000 AED в год', time: '2–4 недели', priority: 'обязательно' },
+        { title: 'Налоговая регистрация (VAT 5%)', detail: 'Обязательна при выручке выше 375 000 AED в год', cost: '0 AED + бухгалтер', time: '1–2 недели', priority: 'рекомендуется' },
+        { title: 'Персональные данные по PDPL', detail: 'Политика конфиденциальности, согласие родителя для учеников до 18 лет', cost: '≈ 2 000–5 000 AED у юриста', time: '1–2 недели', priority: 'обязательно' },
+        { title: 'Проверка требований KHDA', detail: 'Нужна ли лицензия для образовательных услуг в школах Дубая', cost: 'консультация', time: '1 неделя', priority: 'обязательно' },
+        { title: 'Товарный знак', detail: 'Регистрация названия в Министерстве экономики ОАЭ', cost: '≈ 7 000–10 000 AED', time: '3–6 месяцев', priority: 'рекомендуется' },
+        { title: 'Условия подписки на английском', detail: 'Автопродление, отмена, возвраты', cost: 'входит в работу юриста', time: '1 неделя', priority: 'обязательно' }
+      ],
+      risks: [
+        { risk: 'Сбор данных детей без согласия родителя', consequence: 'Штрафы и удаление приложения из магазинов', prevention: 'Регистрация ученика до 18 лет только через родителя' },
+        { risk: 'Работа со школами без нужной лицензии', consequence: 'Школа не сможет заключить договор', prevention: 'Проверить требования KHDA до первых продаж школам' },
+        { risk: 'Обещание гарантированного балла', consequence: 'Жалобы потребителей и возвраты', prevention: 'Писать «цель» и «прогресс», а не «гарантия»' }
+      ],
+      costs: [
+        { item: 'Лицензия фри-зоны', oneTime: '≈ 3 000 AED (оформление)', yearly: '≈ 12 000–20 000 AED', time: '2–4 недели' },
+        { item: 'Юрист: данные и оферта', oneTime: '≈ 2 000–5 000 AED', yearly: '—', time: '1–2 недели' },
+        { item: 'Товарный знак', oneTime: '≈ 7 000–10 000 AED', yearly: '—', time: '3–6 месяцев' },
+        { item: 'Итого', oneTime: '≈ 12 000–18 000 AED', yearly: '≈ 12 000–20 000 AED', time: '1–2 месяца до старта' }
+      ],
+      disclaimer: 'Это не юридическая консультация. Перед запуском проверьте требования с юристом в ОАЭ.'
+    },
+    roadmap: {
+      stages: [
+        { title: 'Подготовка', period: 'Дни 1–30', goal: 'Адаптировать продукт под родителей ОАЭ', tasks: ['Перевести интерфейс на английский силами носителя', 'Сделать еженедельный отчёт для родителя', 'Подключить оплату в AED: Apple Pay, карты, Tabby', 'Провести 10 интервью с родителями из Дубая и Шарджи', 'Открыть компанию во фри-зоне'], pain: 'Родитель не понимает, есть ли прогресс', result: 'Продукт с отчётом для родителя готов к пилотам' },
+        { title: 'Пилот', period: 'Дни 31–60', goal: 'Проверить спрос через школы и чаты', tasks: ['Договориться о бесплатном пилоте с 2 частными школами', 'Запустить 3 Reels «было / стало» с реальными эссе', 'Разослать предложение бесплатной недели в 15 родительских чатов', 'Сравнить конверсию цен 79 и 99 AED'], pain: 'Подготовка слишком дорогая', result: '150 пробных пользователей и понятная цена' },
+        { title: 'Рост', period: 'Дни 61–90', goal: 'Превратить пилоты в продажи', tasks: ['Подписать первый платный школьный пакет', 'Запустить реферальную программу: месяц бесплатно за друга', 'Опубликовать кейс пилота в LinkedIn', 'Увеличить бюджет на лучший рекламный посыл'], pain: 'Мало времени на подготовку', result: '300 платящих учеников и первый школьный договор' }
+      ]
+    },
+    kpi: [
+      { metric: 'Интервью с родителями', target: '10', how: 'Таблица заметок', why: 'Проверка главной боли до запуска' },
+      { metric: 'Пробные пользователи', target: '150', how: 'Регистрации в приложении', why: 'Показывает интерес рынка' },
+      { metric: 'Конверсия пробной недели в оплату', target: '15%', how: 'Аналитика подписок', why: 'Главная метрика ценности' },
+      { metric: 'Платящие ученики', target: '300', how: 'Активные подписки', why: 'Выручка ≈ 28 000 AED в месяц' },
+      { metric: 'Школы на пилоте', target: '2', how: 'Подписанные письма о пилоте', why: 'Самый дешёвый канал роста' },
+      { metric: 'Рост балла за 8 недель', target: '+0.5 band', how: 'Пробный тест в начале и конце', why: 'Доказательство для рекламы и школ' },
+      { metric: 'CAC', target: 'до 80 AED', how: 'Расходы на рекламу ÷ новые платящие', why: 'Окупаемость за первый месяц' }
+    ]
+  };
+  return { brief: brief, report: report };
+});
+
+</script>
+<script>
+/* Globient — интерфейс (одна страница, маршруты через #) */
+(function () {
+  'use strict';
+
+  /* ═════════ Основа ═════════ */
+  var API = location.protocol === 'file:' ? 'http://localhost:3000' : '';
+  var app = document.getElementById('app');
+  var FB = window.GlobientFallback;
+
+  var ORIGINS = ['Казахстан', 'Узбекистан', 'Кыргызстан', 'Таджикистан', 'Россия', 'Беларусь', 'Украина', 'Грузия', 'США', 'Германия', 'Великобритания', 'ОАЭ', 'Китай', 'Израиль', 'Другая страна'];
+  var TARGETS = ['США', 'Евросоюз', 'Германия', 'Франция', 'Великобритания', 'ОАЭ / Залив', 'Китай', 'Япония', 'Южная Корея', 'Бразилия', 'Индия', 'Турция', 'Мексика', 'Индонезия', 'Другой рынок'];
+  var INDUSTRIES = ['E-commerce / Ретейл', 'SaaS / Программное обеспечение', 'Продукты питания и напитки', 'Мода и одежда', 'Финтех', 'Здоровье и медицина', 'Образование / EdTech', 'Недвижимость', 'Туризм и гостиничный бизнес', 'Логистика', 'Производство', 'Медиа и развлечения', 'Консалтинг / Юридические услуги', 'Другая сфера'];
+  var SEGMENTS = ['Малый бизнес (B2B)', 'Корпорации (B2B)', 'Люди 18–30 лет', 'Люди 30–50 лет', 'Люди 50+', 'Профессионалы', 'Родители и семьи', 'Премиум-сегмент'];
+  var GOALS = ['Поиск ниши на рынке', 'Адаптация маркетинга', 'Юридический аудит', 'Ценообразование', 'Поиск партнёров', 'Полная стратегия'];
+  var PLANS = [
+    { id: 'start', name: 'Start', price: 19, feats: ['1 целевой рынок', '5 анализов в месяц', 'Отчёт и ИИ-ассистент', 'Поддержка по email'] },
+    { id: 'growth', name: 'Growth', price: 49, pop: true, feats: ['До 5 целевых рынков', 'Безлимитные анализы', 'Пересборка бренда под рынок', 'Полная стратегия выхода', 'Приоритетная поддержка'] },
+    { id: 'enterprise', name: 'Enterprise', price: 149, feats: ['Безлимитные рынки', 'API-доступ', 'Персональный менеджер', 'Отчёты под вашим брендом', 'SLA и приоритетная очередь'] }
+  ];
+
+  function h(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function $(sel, root) { return (root || document).querySelector(sel); }
+  function $$(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+  function arr(x) { return Array.isArray(x) ? x : []; }
+  function opts(list, sel, ph) { return (ph ? '<option value="" disabled' + (sel ? '' : ' selected') + '>' + h(ph) + '</option>' : '') + list.map(function (o) { return '<option' + (o === sel ? ' selected' : '') + '>' + h(o) + '</option>'; }).join(''); }
+  function rtl(t) { return /[֐-ۿ]/.test(t || '') ? ' dir="rtl"' : ''; }
+
+  function toast(msg) {
+    var old = $('.toast'); if (old) old.remove();
+    var t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); t.textContent = msg;
+    document.body.appendChild(t); setTimeout(function () { t.remove(); }, 3800);
+  }
+
+  // Хранилище: localStorage, а если браузер его запрещает (окно предпросмотра,
+  // приватный режим) — память страницы, чтобы всё работало до перезагрузки.
+  var mem = {};
+  var store = {
+    get: function (k, d) {
+      if (k in mem) return JSON.parse(mem[k]);
+      try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; }
+    },
+    set: function (k, v) {
+      mem[k] = JSON.stringify(v);
+      try { localStorage.setItem(k, mem[k]); } catch (e) { /* хранилище запрещено: остаёмся в памяти */ }
+    }
+  };
+  var session = store.get('glb_session', null); // { token, email, name } или { local: true, email }
+
+  function api(path, o) {
+    o = o || {};
+    var headers = { 'Content-Type': 'application/json' };
+    if (session && session.token) headers.Authorization = 'Bearer ' + session.token;
+    return fetch(API + path, { method: o.method || 'GET', headers: headers, body: o.body ? JSON.stringify(o.body) : undefined })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { if (!r.ok) { var e = new Error(j.error || 'Ошибка ' + r.status); e.status = r.status; throw e; } return j; }); });
+  }
+
+  var health = null;
+  function checkServer() {
+    if (health) return Promise.resolve(health);
+    var ctrl = window.AbortController ? new AbortController() : null;
+    var t = setTimeout(function () { if (ctrl) ctrl.abort(); }, 3500);
+    return fetch(API + '/api/health', { signal: ctrl && ctrl.signal }).then(function (r) { return r.json(); })
+      .then(function (j) { clearTimeout(t); health = j; return j; })
+      .catch(function () { clearTimeout(t); health = { ok: false }; return health; });
+  }
+
+  /* ═════════ Маршруты ═════════ */
+  var routes = [
+    [/^#?\/?$/, home], [/^#\/how$/, function () { home('how'); }], [/^#\/pricing$/, function () { home('pricing'); }],
+    [/^#\/brief$/, brief], [/^#\/wait\/([\w-]+)\/([\w-]+)$/, wait], [/^#\/report\/([\w-]+)$/, reportPage],
+    [/^#\/local\/([\w-]+)$/, localReport], [/^#\/example$/, exampleReport], [/^#\/s\/([\w-]+)$/, packedReport], [/^#\/r\/([\w-]+)$/, sharedReport], [/^#\/reports$/, reportsPage]
+  ];
+  var cleanup = null;
+  function render() {
+    if (cleanup) { cleanup(); cleanup = null; }
+    closeChat();
+    var hash = location.hash || '#/';
+    for (var i = 0; i < routes.length; i++) {
+      var m = hash.match(routes[i][0]);
+      if (m) {
+        $$('[data-nav]').forEach(function (a) { a.classList.toggle('on', hash.indexOf('#/' + a.dataset.nav) === 0); });
+        routes[i][1].apply(null, m.slice(1));
+        if (!/^#\/(how|pricing)$/.test(hash)) window.scrollTo(0, 0);
+        return;
+      }
+    }
+    location.hash = '#/';
+  }
+  window.addEventListener('hashchange', render);
+
+  /* ═════════ Главная ═════════ */
+  function home(anchor) {
+    var pre = store.get('glb_draft', {});
+    var co = pre.company || '';
+    var org = pre.origin || 'Казахстан';
+    var tgt = pre.target || 'ОАЭ / Залив';
+    app.innerHTML =
+      '<section class="hero"><div class="wrap hero-grid">' +
+        '<div>' +
+          '<span class="beta">Открытая бета, всё бесплатно</span>' +
+          '<h1>Ваш продукт заговорит на языке нового рынка</h1>' +
+          '<p class="hero-lead">Globient изучает культуру, цены, законы и конкурентов страны, куда вы хотите выйти, и за несколько минут собирает стратегию, с которой можно начинать работу.</p>' +
+          '<div class="builder">Мы — <input class="slot" id="hCo" placeholder="название" value="' + h(co) + '" aria-label="Название компании" maxlength="40">' +
+          ' из <select class="slot" id="hOrg" aria-label="Родная страна">' + opts(ORIGINS, org) + '</select>.' +
+          ' Хотим продавать в <select class="slot" id="hTgt" aria-label="Целевой рынок">' + opts(TARGETS.filter(function (t) { return t !== 'Другой рынок'; }), tgt) + '</select>.</div>' +
+          '<div class="hero-cta"><a class="btn sun" href="#/brief" id="hGo">Заполнить бриф</a><a class="link" href="#/example">Посмотреть пример отчёта</a></div>' +
+        '</div>' +
+        '<div class="stamps" id="stamps" aria-live="polite"></div>' +
+      '</div></section>' +
+      '<div class="ribbon" aria-hidden="true"><div class="ribbon-track" id="ribbon"></div></div>' +
+
+      '<section class="band" id="how"><div class="wrap">' +
+        '<div class="band-head"><h2>Как это работает</h2><p>Над брифом работает не один ответ ИИ, а команда агентов. Каждый отвечает за свою часть, как сотрудники консалтингового агентства.</p></div>' +
+        '<ol class="steps">' +
+          '<li><div class="n">1</div><h3>Бриф</h3><p>Вы рассказываете о компании, продукте, клиентах и стране, куда хотите выйти. Около 5 минут.</p></li>' +
+          '<li><div class="n">2</div><h3>Исследование</h3><p>Агент-исследователь ищет в Google свежие цены, конкурентов, законы и тренды этой страны.</p></li>' +
+          '<li><div class="n">3</div><h3>Команда специалистов</h3><p>Стратег, культуролог, бренд-стратег, экономист и юрист пишут свои разделы, планировщик собирает план.</p></li>' +
+          '<li><div class="n">4</div><h3>Отчёт и вопросы</h3><p>Вы читаете отчёт, скачиваете PDF, выгружаете задачи команде и уточняете детали в чате с ИИ.</p></li>' +
+        '</ol>' +
+      '</div></section>' +
+
+      '<section class="band fog"><div class="wrap">' +
+        '<div class="band-head"><h2>Что будет в отчёте</h2><p>Каждый раздел написан под ваш продукт и вашу страну: цены в местной валюте, реальные площадки, законы и конкуренты.</p></div>' +
+        '<div class="contents">' +
+          [['Обзор', 'Оценка рынка и готовности, УТП под страну, главные риски', 'var(--blue-d)'],
+           ['Аудитория', 'Портрет покупателя в новой стране, его боли и момент, когда они ощущаются', 'var(--poppy)'],
+           ['Культура', 'Форматы контента по платформам, визуальные тренды, неписаные правила и табу', 'var(--lilac)'],
+           ['Бренд', 'Три варианта названия, пять слоганов на языке рынка, голос бренда', 'var(--sun)'],
+           ['Рынок', 'Размер рынка, реальные конкуренты с ценами, свободные ниши', 'var(--blue-d)'],
+           ['Экономика', 'Цены для трёх сегментов, каналы продаж с долями, юнит-экономика', 'var(--mint)'],
+           ['Юридический аудит', 'Обязательные шаги, риски и стоимость соответствия требованиям', '#B8C2D9'],
+           ['План и KPI', 'Три этапа на 90 дней с задачами, болью клиента и метриками', 'var(--poppy)']]
+            .map(function (c) { return '<div style="--c:' + c[2] + '"><b>' + c[0] + '</b><span>' + c[1] + '</span></div>'; }).join('') +
+        '</div>' +
+        '<div class="example-cta"><p><b>Пример: приложение для IELTS из Казахстана выходит в ОАЭ</b>Готовый отчёт, чтобы увидеть формат до заполнения брифа.</p><a class="btn sun" href="#/example">Открыть пример</a></div>' +
+      '</div></section>' +
+
+      pricingBlock() +
+
+      '<section class="band fog"><div class="wrap">' +
+        '<div class="band-head"><h2>Почему сейчас бесплатно</h2><p>Globient — молодой проект. Чтобы анализ стал точнее, нам нужны реальные кейсы и честная обратная связь.</p></div>' +
+        '<div class="why">' +
+          '<div><i style="background:var(--blue-d)"></i><h3>Учимся на реальных кейсах</h3><p>Каждый бриф показывает, где агенты ошибаются, а где попадают точно. Так мы настраиваем их под отрасли и страны.</p></div>' +
+          '<div><i style="background:var(--sun)"></i><h3>Слушаем первых пользователей</h3><p>Нам важно понять, что действительно помогает, до того как просить за это деньги.</p></div>' +
+          '<div><i style="background:var(--mint)"></i><h3>Данные остаются вашими</h3><p>Пароли хранятся в зашифрованном виде, отчёты видите только вы и те, кому вы дали ссылку.</p></div>' +
+        '</div>' +
+      '</div></section>' +
+
+      '<section class="final"><div class="wrap"><h2>Проверьте, как ваш продукт будет звучать в другой стране</h2><a class="btn sun" href="#/brief">Начать анализ</a></div></section>' +
+      footer();
+
+    var OTHERS = ['Южная Корея', 'Германия', 'Япония', 'Бразилия', 'США', 'Турция'];
+    function syncDraft() {
+      var d = store.get('glb_draft', {});
+      d.company = $('#hCo').value.trim(); d.origin = $('#hOrg').value; d.target = $('#hTgt').value;
+      store.set('glb_draft', d); drawStamps();
+    }
+    function drawStamps() {
+      var t = $('#hTgt').value, c = $('#hCo').value.trim() || 'Ваш бренд';
+      var list = [t].concat(OTHERS.filter(function (x) { return x !== t; }).slice(0, 2));
+      $('#stamps').innerHTML = list.map(function (country, i) {
+        var m = FB.MARKETS[country]; var s = m.slogans[i === 0 ? 1 : 2];
+        return '<div class="stamp s' + (i + 1) + '"><div class="stamp-top"><span>' + h(c) + ' в ' + h(country) + '</span><b>' + h(m.cur) + '</b></div>' +
+          '<div class="sl"' + rtl(s[0]) + '>' + h(s[0].replace(/\{b\}/g, c)) + '</div><div class="tr">' + h(s[1].replace(/\{b\}/g, c)) + '</div></div>';
+      }).join('');
+      var items = Object.keys(FB.MARKETS).map(function (k) { var s = FB.MARKETS[k].slogans[0]; return '<span' + rtl(s[0]) + '>' + h(s[0].replace(/\{b\}/g, c)) + '</span>'; });
+      var uniq = items.filter(function (x, i) { return items.indexOf(x) === i; }).join('');
+      $('#ribbon').innerHTML = uniq + uniq;
+    }
+    function fit() {
+      var b = $('.builder'), ms = document.createElement('span'); ms.className = 'measure'; b.appendChild(ms);
+      ms.textContent = $('#hCo').value || $('#hCo').placeholder; $('#hCo').style.width = (ms.offsetWidth + 18) + 'px';
+      ['#hOrg', '#hTgt'].forEach(function (s) { var el = $(s); ms.textContent = el.options[el.selectedIndex].text; el.style.width = (ms.offsetWidth + 40) + 'px'; });
+      ms.remove();
+    }
+    ['#hCo', '#hOrg', '#hTgt'].forEach(function (s) { $(s).addEventListener('input', function () { syncDraft(); fit(); }); $(s).addEventListener('change', function () { syncDraft(); fit(); }); });
+    drawStamps(); fit();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+    if (anchor) setTimeout(function () { var el = document.getElementById(anchor); if (el) el.scrollIntoView({ behavior: 'smooth' }); }, 30);
+  }
+
+  function pricingBlock() {
+    return '<section class="band" id="pricing"><div class="wrap">' +
+      '<div class="band-head"><h2>Тарифы после беты</h2><p>Сейчас все три тарифа бесплатны. Цены начнут действовать только после официального запуска, и мы предупредим заранее.</p></div>' +
+      '<div class="plans">' + PLANS.map(function (p) {
+        return '<div class="plan-col' + (p.pop ? ' pop' : '') + '">' +
+          '<div class="plan-name">' + p.name + (p.pop ? '<span class="plan-tag">Чаще выбирают</span>' : '') + '</div>' +
+          '<div><div class="plan-price">$0 <small>в бету</small></div><p class="plan-later">потом $' + p.price + ' в месяц</p></div>' +
+          '<ul>' + p.feats.map(function (f) { return '<li>' + h(f) + '</li>'; }).join('') + '</ul>' +
+          '<a class="btn' + (p.pop ? '' : ' ghost') + '" href="#/brief" data-plan="' + p.id + '">Попробовать бесплатно</a>' +
+        '</div>';
+      }).join('') + '</div>' +
+      '<div class="promises"><span>Без автосписаний после беты</span><span>Предупредим за 30 дней до запуска тарифов</span><span>Ранний доступ к новым функциям</span></div>' +
+    '</div></section>';
+  }
+
+  function footer() {
+    return '<footer class="foot"><div class="wrap"><span>© 2026 Globient. Проект о глокализации бизнеса Центральной Азии.</span><a href="#/reports">Мои отчёты</a><span>Отчёт — это рекомендации, а не юридическая консультация.</span></div></footer>';
+  }
+
+  document.addEventListener('click', function (e) {
+    var p = e.target.closest && e.target.closest('[data-plan]');
+    if (p) { var d = store.get('glb_draft', {}); d.plan = p.dataset.plan; store.set('glb_draft', d); }
+  });
+
+  /* ═════════ Бриф (5 шагов) ═════════ */
+  function brief() {
+    var d = store.get('glb_draft', {});
+    d.segments = arr(d.segments); d.goals = arr(d.goals); d.plan = d.plan || 'growth';
+    var step = 1, authMode = 'register';
+    var TITLES = ['О компании', 'Продукт', 'Аудитория и конкуренты', 'Тариф и цели', session ? 'Запуск анализа' : 'Аккаунт и запуск'];
+
+    app.innerHTML = '<div class="ob"><div class="ob-main"><div class="ob-form" id="obForm"></div></div>' +
+      '<aside class="ob-side" aria-label="Предпросмотр брифа"><div class="ob-side-in"><h2>Ваш бриф</h2><div class="pv" id="pv"></div>' +
+      '<div class="ready"><div class="ready-top"><span>Готовность</span><b id="rdy">0%</b></div><div class="ob-bar"><i id="rdyBar"></i></div><p class="hint" id="rdyHint"></p></div></div></aside></div>';
+    var form = $('#obForm');
+
+    function save() { store.set('glb_draft', d); preview(); }
+
+    function head() {
+      return '<div class="ob-progress"><span>Шаг ' + step + ' из 5</span><div class="ob-bar"><i style="width:' + (step * 20) + '%"></i></div></div>' +
+        '<h1>' + TITLES[step - 1] + '</h1>';
+    }
+    function nav(last) {
+      return '<div class="ob-nav">' + (step > 1 ? '<button class="btn ghost" type="button" id="back">Назад</button>' : '<span></span>') +
+        '<button class="btn" type="button" id="next">' + (last ? 'Запустить анализ' : 'Дальше') + '</button></div>';
+    }
+    function field(id, label, input, opt) {
+      return '<div class="field"><label for="' + id + '">' + label + (opt ? ' <span class="opt">необязательно</span>' : '') + '</label>' + input + '<div class="ferr hidden" id="e-' + id + '"></div></div>';
+    }
+
+    function draw() {
+      var html = '<form novalidate id="stepForm">' + head();
+      if (step === 1) {
+        html += '<p class="sub">С этого начинается анализ: пара рынков задаёт культурный и правовой контекст.</p>' +
+          field('company', 'Название компании', '<input class="in" id="company" value="' + h(d.company || '') + '" placeholder="Например, Dala Snacks" autocomplete="organization">') +
+          '<div class="row2">' + field('origin', 'Где вы сейчас', '<select class="in" id="origin">' + opts(ORIGINS, d.origin, 'Выберите страну') + '</select>') +
+          field('target', 'Куда хотите выйти', '<select class="in" id="target">' + opts(TARGETS, d.target, 'Выберите рынок') + '</select>') + '</div>';
+      }
+      if (step === 2) {
+        html += '<p class="sub">Чем конкретнее описание, тем точнее будут цены, слоганы и план.</p>' +
+          field('industry', 'Сфера', '<select class="in" id="industry">' + opts(INDUSTRIES, d.industry, 'Выберите сферу') + '</select>') +
+          '<div class="field"><label for="product">Что вы продаёте</label><textarea class="in" id="product" placeholder="Что за продукт, кому, сколько стоит, чем отличается от других">' + h(d.product || '') + '</textarea>' +
+          '<div class="suggest"><button type="button" data-sg="product">Показать пример</button><span id="sg-product"></span></div><div class="ferr hidden" id="e-product"></div></div>' +
+          field('website', 'Сайт или соцсеть', '<input class="in" id="website" type="url" value="' + h(d.website || '') + '" placeholder="https://">', true);
+      }
+      if (step === 3) {
+        html += '<p class="sub">Расскажите о клиентах так, как рассказали бы новому сотруднику.</p>' +
+          '<div class="field"><span class="lab" id="segLab">Кто ваши клиенты</span><div class="chips" role="group" aria-labelledby="segLab">' +
+          SEGMENTS.map(function (s) { return '<button type="button" class="chip" data-seg="' + h(s) + '" aria-pressed="' + (d.segments.indexOf(s) >= 0) + '">' + h(s) + '</button>'; }).join('') +
+          '</div><div class="ferr hidden" id="e-seg"></div></div>' +
+          '<div class="field"><label for="audience">Опишите клиента</label><textarea class="in" id="audience" placeholder="Возраст, чем занимается, что его беспокоит, как решает купить">' + h(d.audience || '') + '</textarea>' +
+          '<div class="suggest"><button type="button" data-sg="audience">Показать пример</button><span id="sg-audience"></span></div><div class="ferr hidden" id="e-audience"></div></div>' +
+          field('competitors', 'Конкуренты', '<input class="in" id="competitors" value="' + h(d.competitors || '') + '" placeholder="Через запятую">', true);
+      }
+      if (step === 4) {
+        html += '<p class="sub">Сейчас всё бесплатно. Выбор тарифа помогает нам понять спрос и ни к чему вас не обязывает.</p>' +
+          '<div class="field"><span class="lab" id="planLab">Какой тариф подошёл бы вам после беты</span><div class="pick" role="group" aria-labelledby="planLab">' +
+          PLANS.map(function (p) { return '<button type="button" data-pl="' + p.id + '" aria-pressed="' + (d.plan === p.id) + '"><b>' + p.name + '</b><span>$' + p.price + ' в месяц после беты</span></button>'; }).join('') + '</div></div>' +
+          '<div class="field"><span class="lab" id="goalLab">Что важнее всего разобрать</span><div class="chips" role="group" aria-labelledby="goalLab">' +
+          GOALS.map(function (g) { return '<button type="button" class="chip" data-goal="' + h(g) + '" aria-pressed="' + (d.goals.indexOf(g) >= 0) + '">' + h(g) + '</button>'; }).join('') +
+          '</div><p class="hint">Отчёт всегда полный, а выбранные темы агенты разберут глубже.</p><div class="ferr hidden" id="e-goals"></div></div>';
+      }
+      if (step === 5) {
+        html += '<dl class="summary">' +
+          [['Компания', d.company], ['Маршрут', d.origin + ' → ' + d.target], ['Сфера', d.industry], ['Клиенты', d.segments.join(', ')], ['Цели', d.goals.join(', ')]]
+            .map(function (r) { return '<div><dt class="k">' + r[0] + '</dt><dd style="margin:0">' + h(r[1] || '—') + '</dd></div>'; }).join('') + '</dl>';
+        if (session) {
+          html += '<p class="note-box">Вы вошли как ' + h(session.email) + '. Отчёт сохранится в разделе «Мои отчёты».' + (session.local ? ' Сервер недоступен, поэтому отчёт будет собран в запасном режиме прямо в браузере.' : '') + ' <button class="link" type="button" id="logout">Выйти</button></p>';
+        } else {
+          html += '<p class="sub" style="margin-bottom:24px">Аккаунт нужен, чтобы отчёт сохранился и его можно было открыть позже.</p>' +
+            '<div class="alert hidden" id="authErr" role="alert"></div>' +
+            field('email', 'Email', '<input class="in" id="email" type="email" autocomplete="email" value="' + h(d.email || '') + '" placeholder="you@example.com">') +
+            (authMode === 'register' ? field('name', 'Имя', '<input class="in" id="name" autocomplete="name" value="' + h(d.name || '') + '">', true) : '') +
+            field('password', 'Пароль', '<input class="in" id="password" type="password" autocomplete="' + (authMode === 'register' ? 'new-password' : 'current-password') + '" placeholder="Не короче 8 символов">') +
+            '<p class="auth-switch">' + (authMode === 'register' ? 'Уже есть аккаунт? <button class="link" type="button" id="swAuth">Войти</button>' : 'Нет аккаунта? <button class="link" type="button" id="swAuth">Создать</button>') + '</p>';
+        }
+      }
+      html += nav(step === 5) + '</form>';
+      form.innerHTML = html;
+      bind();
+      preview();
+      var first = form.querySelector('.in'); if (first && step > 1 && window.innerWidth > 960) first.focus({ preventScroll: true });
+    }
+
+    function bind() {
+      $$('.in', form).forEach(function (el) {
+        el.addEventListener('input', function () {
+          if (['company', 'origin', 'target', 'industry', 'product', 'website', 'audience', 'competitors', 'email', 'name'].indexOf(el.id) >= 0) d[el.id] = el.value;
+          el.classList.remove('err'); var e = $('#e-' + el.id); if (e) e.classList.add('hidden');
+          save();
+        });
+        el.addEventListener('change', function () { if (el.tagName === 'SELECT') { d[el.id] = el.value; save(); } });
+      });
+      $$('[data-seg]', form).forEach(function (b) { b.onclick = function () { toggle(d.segments, b.dataset.seg); b.setAttribute('aria-pressed', d.segments.indexOf(b.dataset.seg) >= 0); $('#e-seg').classList.add('hidden'); save(); }; });
+      $$('[data-goal]', form).forEach(function (b) { b.onclick = function () { toggle(d.goals, b.dataset.goal); b.setAttribute('aria-pressed', d.goals.indexOf(b.dataset.goal) >= 0); $('#e-goals').classList.add('hidden'); save(); }; });
+      $$('[data-pl]', form).forEach(function (b) { b.onclick = function () { d.plan = b.dataset.pl; $$('[data-pl]', form).forEach(function (x) { x.setAttribute('aria-pressed', x === b); }); save(); }; });
+      $$('[data-sg]', form).forEach(function (b) { b.onclick = function () { suggest(b.dataset.sg, b); }; });
+      var back = $('#back'); if (back) back.onclick = function () { step--; draw(); window.scrollTo(0, 0); };
+      var sw = $('#swAuth'); if (sw) sw.onclick = function () { authMode = authMode === 'register' ? 'login' : 'register'; draw(); };
+      var lo = $('#logout'); if (lo) lo.onclick = function () { logout(); draw(); };
+      // Кнопка «Дальше» работает через click, а не через отправку формы:
+      // в окнах предпросмотра отправка форм запрещена браузером.
+      function next() { if (!validate()) return; if (step < 5) { step++; draw(); window.scrollTo(0, 0); } else submit(); }
+      $('#next').onclick = next;
+      $('#stepForm').addEventListener('submit', function (e) { e.preventDefault(); });
+      $$('input.in, select.in', form).forEach(function (el) { el.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); next(); } }); });
+    }
+
+    function toggle(list, v) { var i = list.indexOf(v); if (i >= 0) list.splice(i, 1); else list.push(v); }
+
+    function err(id, msg) { var e = $('#e-' + id); if (e) { e.textContent = msg; e.classList.remove('hidden'); } var el = $('#' + id); if (el) el.classList.add('err'); return false; }
+    function validate() {
+      var ok = true, v = function (k) { return String(d[k] || '').trim(); };
+      if (step === 1) { if (!v('company')) ok = err('company', 'Напишите название компании'); if (!v('origin')) ok = err('origin', 'Выберите страну'); if (!v('target')) ok = err('target', 'Выберите рынок'); }
+      if (step === 2) { if (!v('industry')) ok = err('industry', 'Выберите сферу'); if (v('product').length < 30) ok = err('product', 'Опишите продукт подробнее: хотя бы 30 символов, сейчас ' + v('product').length); }
+      if (step === 3) { if (!d.segments.length) ok = err('seg', 'Выберите хотя бы один вариант'); if (!v('audience')) ok = err('audience', 'Опишите клиента в паре предложений'); }
+      if (step === 4) { if (!d.goals.length) ok = err('goals', 'Выберите хотя бы одну цель'); }
+      if (step === 5 && !session) {
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(($('#email').value || '').trim())) ok = err('email', 'Проверьте email, например you@example.com');
+        if (($('#password').value || '').length < 8) ok = err('password', 'Пароль должен быть не короче 8 символов');
+      }
+      if (!ok) { var f = form.querySelector('.err'); if (f) f.focus(); }
+      return ok;
+    }
+
+    function suggest(field, btn) {
+      btn.disabled = true; var lab = $('#sg-' + field); lab.textContent = 'Пишем пример…';
+      checkServer().then(function (hl) {
+        if (!hl.ok) return { text: FB.HINTS[field][Math.floor(Math.random() * 3)], mode: 'fallback' };
+        return api('/api/suggest', { method: 'POST', body: { field: field, brief: d } });
+      }).then(function (r) {
+        var el = $('#' + field); el.value = r.text; d[field] = r.text; save();
+        el.classList.remove('err'); $('#e-' + field).classList.add('hidden');
+        lab.textContent = r.mode === 'ai' ? 'Пример написан ИИ для вашей компании. Отредактируйте под себя.' : 'Это готовый пример. Замените на свои данные.';
+      }).catch(function () { lab.textContent = 'Не получилось. Попробуйте ещё раз.'; })
+        .then(function () { btn.disabled = false; });
+    }
+
+    function preview() {
+      var rows = [['Компания', d.company], ['Маршрут', d.origin && d.target ? d.origin + ' → ' + d.target : d.origin || d.target], ['Сфера', d.industry], ['Продукт', d.product && cut(d.product, 90)], ['Клиенты', d.segments.join(', ')], ['Конкуренты', d.competitors], ['Цели', d.goals.join(', ')]];
+      $('#pv').innerHTML = rows.map(function (r) { return '<div><div class="k">' + r[0] + '</div><div class="v' + (r[1] ? '' : ' empty') + '">' + h(r[1] || 'пока пусто') + '</div></div>'; }).join('');
+      var checks = [d.company, d.origin, d.target, d.industry, (d.product || '').length >= 30, d.segments.length, d.audience, d.goals.length];
+      var pct = Math.round(checks.filter(Boolean).length / checks.length * 100);
+      $('#rdy').textContent = pct + '%'; $('#rdyBar').style.width = pct + '%';
+      $('#rdyHint').textContent = pct < 40 ? 'Заполните основные поля.' : pct < 100 ? 'Ещё немного, и бриф готов.' : 'Бриф готов к анализу.';
+    }
+
+    function submit() {
+      var btn = $('#next'); btn.disabled = true; btn.textContent = 'Запускаем…';
+      var authErr = $('#authErr'); if (authErr) authErr.classList.add('hidden');
+      var payload = { company: d.company, origin: d.origin, target: d.target, industry: d.industry, product: d.product, website: d.website, segments: d.segments, audience: d.audience, competitors: d.competitors, goals: d.goals, plan: d.plan };
+
+      checkServer().then(function (hl) {
+        if (!hl.ok) return localFlow(payload);
+        var auth = session && session.token ? Promise.resolve() : (function () {
+          var email = $('#email').value.trim(), pw = $('#password').value, name = $('#name') ? $('#name').value.trim() : '';
+          return api('/api/auth/' + authMode, { method: 'POST', body: { email: email, password: pw, name: name } }).then(function (r) { session = { token: r.token, email: r.email, name: r.name }; store.set('glb_session', session); });
+        })();
+        return auth.then(function () { return api('/api/analyze', { method: 'POST', body: { brief: payload } }); })
+          .then(function (r) { location.hash = '#/wait/' + r.reportId + '/' + r.jobId; });
+      }).catch(function (e) {
+        btn.disabled = false; btn.textContent = 'Запустить анализ';
+        if (e.status === 401 && session && session.token) { logout(); draw(); toast('Сессия устарела. Войдите снова.'); return; }
+        if (authErr) { authErr.textContent = e.message; authErr.classList.remove('hidden'); } else toast(e.message);
+      });
+    }
+
+    function localFlow(payload) {
+      var email = session ? session.email : $('#email').value.trim().toLowerCase();
+      var pwEl = $('#password');
+      var p = session ? Promise.resolve() : sha(pwEl.value + '|' + email).then(function (hash) {
+        var users = store.get('glb_local_users', {});
+        if (authMode === 'login') {
+          if (!users[email]) throw new Error('Аккаунт с таким email на этом устройстве не найден. Создайте новый.');
+          if (users[email] !== hash) throw new Error('Неверный пароль');
+        } else {
+          if (users[email] && users[email] !== hash) throw new Error('Этот email уже зарегистрирован на этом устройстве. Нажмите «Войти».');
+          users[email] = hash; store.set('glb_local_users', users);
+        }
+        session = { local: true, email: email }; store.set('glb_session', session);
+      });
+      return p.then(function () {
+        var rep = FB.build(payload);
+        rep.meta.warnings.unshift('Сервер Globient недоступен, поэтому отчёт собран прямо в браузере. Запустите сервер (npm start), чтобы работал ИИ.');
+        var list = store.get('glb_local_reports', {});
+        var rid = 'L' + Date.now().toString(36);
+        list[rid] = { id: rid, owner: email, brief: payload, report: rep, createdAt: Date.now() };
+        store.set('glb_local_reports', list);
+        location.hash = '#/local/' + rid;
+      });
+    }
+
+    draw();
+  }
+
+  function sha(s) {
+    if (!window.crypto || !crypto.subtle) return Promise.resolve('plain:' + s.length + ':' + s.split('').reduce(function (a, c) { return (a * 31 + c.charCodeAt(0)) >>> 0; }, 7));
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)).then(function (b) { return Array.prototype.map.call(new Uint8Array(b), function (x) { return ('0' + x.toString(16)).slice(-2); }).join(''); });
+  }
+  function cut(s, n) { s = String(s || ''); return s.length > n ? s.slice(0, n - 1) + '…' : s; }
+  function logout() { session = null; store.set('glb_session', null); }
+
+  /* ═════════ Ожидание анализа (SSE) ═════════ */
+  var AGENT_LIST = [
+    ['research', 'Исследователь', 'Ищет свежие данные о рынке'],
+    ['strategist', 'Стратег', 'Оценка рынка, УТП, конкуренты'],
+    ['audience', 'Аналитик культуры', 'Аудитория, боли, тренды, табу'],
+    ['brand', 'Бренд-стратег', 'Названия, слоганы, голос бренда'],
+    ['economics', 'Экономист', 'Цены, каналы, юнит-экономика'],
+    ['legal', 'Юрист', 'Законы, сертификаты, риски'],
+    ['planner', 'Планировщик', 'План на 90 дней и KPI']
+  ];
+  function wait(reportId, jobId) {
+    app.innerHTML = '<div class="wait"><h1>Анализируем рынок</h1><p class="sub">Обычно это занимает 1–3 минуты. Можно закрыть вкладку: отчёт сохранится в разделе «Мои отчёты».</p>' +
+      '<div class="wait-bar"><i id="wBar"></i></div><div class="wait-meta"><span id="wMsg" aria-live="polite">Подключаемся…</span><b id="wPct">0%</b></div>' +
+      '<div class="agents">' + AGENT_LIST.map(function (a, i) { return '<div class="agent" id="ag-' + a[0] + '"><i class="dot" aria-hidden="true">' + (i + 1) + '</i><div><b>' + a[1] + '</b><span>' + a[2] + '</span></div><em>ждёт</em></div>'; }).join('') + '</div></div>';
+    function set(name, state) {
+      var el = $('#ag-' + name); if (!el) return;
+      el.className = 'agent ' + state;
+      $('em', el).textContent = { work: 'работает', done: 'готово', fail: 'запасной вариант' }[state] || 'ждёт';
+      if (state === 'done') $('.dot', el).textContent = '✓';
+    }
+    var es = new EventSource(API + '/api/jobs/' + jobId + '/events');
+    es.addEventListener('progress', function (e) {
+      var p = JSON.parse(e.data);
+      $('#wBar').style.width = p.percent + '%'; $('#wPct').textContent = p.percent + '%'; $('#wMsg').textContent = p.message;
+      var st = p.stage || '';
+      if (st === 'research') set('research', 'work');
+      else if (st === 'research-done') set('research', 'done');
+      else if (/-done$/.test(st)) set(st.replace('-done', ''), 'done');
+      else if (/-fail$/.test(st)) set(st.replace('-fail', ''), 'fail');
+      else if (st === 'planner') set('planner', 'work');
+      else if (st === 'fallback') AGENT_LIST.forEach(function (a) { set(a[0], 'fail'); });
+      else if (st === 'done') AGENT_LIST.forEach(function (a) { var el = $('#ag-' + a[0]); if (el && !/fail/.test(el.className)) set(a[0], 'done'); });
+      else if (AGENT_LIST.some(function (a) { return a[0] === st; })) set(st, 'work');
+    });
+    es.addEventListener('done', function () { es.close(); setTimeout(function () { location.hash = '#/report/' + reportId; }, 500); });
+    es.addEventListener('failed', function (e) {
+      es.close(); var p = {}; try { p = JSON.parse(e.data); } catch (x) { /* */ }
+      $('#wMsg').textContent = p.message || 'Анализ не удался';
+      app.querySelector('.wait').insertAdjacentHTML('beforeend', '<p style="margin-top:28px"><a class="btn" href="#/reports">Открыть мои отчёты</a></p>');
+    });
+    es.onerror = function () { if (es.readyState === 2) $('#wMsg').textContent = 'Связь с сервером потеряна. Отчёт появится в разделе «Мои отчёты», когда будет готов.'; };
+    cleanup = function () { es.close(); };
+  }
+
+  /* ═════════ Отчёт ═════════ */
+  function loading(text) { app.innerHTML = '<div class="page"><p class="muted">' + h(text || 'Загружаем отчёт…') + '</p></div>'; }
+  function problem(title, text, link) { app.innerHTML = '<div class="page"><h1>' + h(title) + '</h1><p class="muted" style="margin-bottom:28px">' + h(text) + '</p>' + (link || '<a class="btn" href="#/brief">Новый анализ</a>') + '</div>'; }
+
+  function reportPage(rid) {
+    if (!session || !session.token) return problem('Войдите, чтобы открыть отчёт', 'Отчёты видны только владельцу аккаунта.', '<a class="btn" href="#/reports">Войти</a>');
+    loading();
+    api('/api/reports/' + rid).then(function (r) {
+      if (r.status === 'processing') { location.hash = '#/wait/' + rid + '/' + r.jobId; return; }
+      if (!r.report) return problem('Отчёт не готов', 'Анализ не удалось завершить. Запустите его заново.');
+      showReport(r.report, { reportId: rid, shareId: r.shareId, canShare: true });
+    }).catch(function (e) {
+      if (e.status === 401) { logout(); return problem('Сессия устарела', 'Войдите снова, чтобы открыть отчёт.', '<a class="btn" href="#/reports">Войти</a>'); }
+      problem('Отчёт не найден', e.message === 'Failed to fetch' ? 'Сервер недоступен. Проверьте, что он запущен.' : e.message);
+    });
+  }
+  function localReport(rid) {
+    var rec = store.get('glb_local_reports', {})[rid];
+    if (!rec) return problem('Отчёт не найден', 'Локальные отчёты хранятся только в этом браузере.');
+    showReport(rec.report, { local: true });
+  }
+  function exampleReport() { showReport(window.GlobientExample.report, { example: true }); }
+  function packedReport(code) {
+    loading();
+    unpack(code).then(function (R) { showReport(R, { shared: true, packed: code }); })
+      .catch(function () { problem('Ссылка повреждена', 'Скопируйте ссылку целиком и попробуйте ещё раз.', '<a class="btn" href="#/">На главную</a>'); });
+  }
+  function sharedReport(sid) {
+    loading();
+    api('/api/share/' + sid).then(function (r) { showReport(r.report, { shared: true, shareId: sid }); })
+      .catch(function (e) { problem('Ссылка не работает', e.message, '<a class="btn" href="#/">На главную</a>'); });
+  }
+
+  var SECTIONS = [['overview', 'Обзор', 'var(--blue-d)'], ['audience', 'Аудитория', 'var(--poppy)'], ['culture', 'Культура', 'var(--lilac)'], ['brand', 'Бренд', 'var(--sun)'], ['market', 'Рынок', 'var(--blue-d)'], ['economics', 'Экономика', 'var(--mint)'], ['legal', 'Юридический аудит', '#B8C2D9'], ['plan', 'План на 90 дней', 'var(--poppy)'], ['kpi', 'KPI', 'var(--mint)']];
+  var SEC_COLOR = {}; SECTIONS.forEach(function (x) { SEC_COLOR[x[0]] = x[2]; });
+  var COLORS = ['#9FD0FF', '#FFB8A6', '#A6E8CF', '#CFC5FF', '#FFE08A'];
+
+  function tbl(head, rows, cls) {
+    return '<div class="tbl-wrap"><table class="tbl"><thead><tr>' + head.map(function (x) { return '<th scope="col">' + h(x) + '</th>'; }).join('') + '</tr></thead><tbody>' +
+      rows.map(function (r) { return '<tr' + (r.cls ? ' class="' + r.cls + '"' : '') + '>' + (r.cells || r).map(function (c) { return '<td>' + (c && c.html ? c.html : h(c)) + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>';
+  }
+
+  function showReport(R, ctx) {
+    var m = R.meta || {}, o = R.overview || {}, sc = o.scores || {}, au = R.audience || {}, cu = R.culture || {}, br = R.brand || {}, mk = R.market || {}, ec = R.economics || {}, lg = R.legal || {}, rm = R.roadmap || {};
+    var date = new Date(m.createdAt || Date.now()).toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', year: 'numeric' });
+    var warns = arr(m.warnings);
+    var persona = au.persona || {};
+    var tone = br.tone || {};
+    var dist = arr(ec.distribution);
+
+    var modeLabel = m.mode === 'ai' ? 'Анализ ИИ: ' + m.model : m.mode === 'example' ? 'Пример отчёта' : 'Запасной режим';
+    var html = '<header class="rep-band"><div class="wrap">' +
+      '<h1>' + h(m.company) + ' выходит на рынок «' + h(m.target) + '»</h1>' +
+      '<div class="rep-meta"><span>' + h(m.origin) + ' → ' + h(m.target) + '</span><span>' + h(m.industry) + '</span><span>' + date + '</span><span class="' + (m.mode === 'ai' ? 'ai' : '') + '">' + h(modeLabel) + '</span></div>' +
+      '<div class="actions no-print">' +
+        '<button class="btn small sun" id="aPdf" type="button">Скачать PDF</button>' +
+        '<button class="btn small ghost" id="aExp" type="button" aria-haspopup="true" aria-expanded="false">Задачи для команды</button>' +
+        '<button class="btn small ghost" id="aShare" type="button">Поделиться ссылкой</button>' +
+        '<button class="btn small ghost" id="aChat" type="button">Спросить ИИ</button>' +
+        '<div class="menu hidden" id="expMenu" role="menu">' +
+          '<button role="menuitem" type="button" data-exp="md">Markdown<span>Файл .md для документации или GitHub</span></button>' +
+          '<button role="menuitem" type="button" data-exp="notion">Notion<span>В Notion: Import, затем Markdown</span></button>' +
+          '<button role="menuitem" type="button" data-exp="jira">Jira<span>В Jira: Import issues, затем CSV</span></button>' +
+        '</div>' +
+      '</div>' +
+      (warns.length ? '<div class="warn" role="note">' + warns.map(function (w) { return '<p>' + h(w) + '</p>'; }).join('') + '</div>' : '') +
+      '</div></header>' +
+      '<div class="rep"><nav class="toc" aria-label="Разделы отчёта">' + SECTIONS.map(function (s, i) { return '<a href="#' + s[0] + '" data-sec="' + s[0] + '" style="--c:' + s[2] + '"' + (i === 0 ? ' class="on"' : '') + '>' + s[1] + '</a>'; }).join('') + '</nav><article>' +
+
+      // Обзор
+      '<section class="sec" id="overview" style="--c:' + SEC_COLOR.overview + '"><div class="sec-h"><i></i><h2>Обзор</h2></div>' +
+        '<p class="lead">' + h(o.verdict) + '</p>' +
+        '<div class="scores">' +
+          '<div><div class="k">Привлекательность рынка</div><div class="v">' + h(sc.attractiveness) + '<small> из 10</small></div><div class="meter" style="--c:var(--blue-d)"><i style="width:' + (Number(sc.attractiveness) || 0) * 10 + '%"></i></div><p>' + h(sc.attractivenessNote) + '</p></div>' +
+          '<div><div class="k">Готовность к выходу</div><div class="v">' + h(sc.readiness) + '<small>%</small></div><div class="meter" style="--c:var(--mint-ink)"><i style="width:' + (Number(sc.readiness) || 0) + '%"></i></div><p>' + h(sc.readinessNote) + '</p></div>' +
+          '<div><div class="k">Конкуренция</div><div class="v">' + h(sc.competition) + '</div><div class="meter" style="--c:var(--sun-d)"><i style="width:' + ({ 'низкая': 33, 'средняя': 66, 'высокая': 100 }[sc.competition] || 50) + '%"></i></div><p>' + h(sc.competitionNote) + '</p></div>' +
+          '<div><div class="k">Когда входить</div><div class="v" style="font-size:24px">' + h(sc.entryWindow) + '</div><p>' + h(sc.entryWindowNote) + '</p></div>' +
+        '</div>' +
+        '<p class="insight"><span class="k">Главная мысль</span><span class="mark">' + h(o.keyInsight) + '</span></p>' +
+        '<h3>УТП для нового рынка</h3><p class="prose">' + h(o.usp) + '</p>' +
+        '<h3>Профиль компании</h3><p class="prose">' + h(o.profile) + '</p>' +
+        '<h3>Главные риски</h3>' + tbl(['Риск', 'Как снизить'], arr(o.risks).map(function (r) { return [r.risk, r.mitigation]; })) +
+      '</section>' +
+
+      // Аудитория
+      '<section class="sec" id="audience" style="--c:' + SEC_COLOR.audience + '"><div class="sec-h"><i></i><h2>Аудитория</h2></div>' +
+        '<div class="persona"><div><div class="av" aria-hidden="true">' + h(String(persona.name || '?').trim().charAt(0)) + '</div><div class="nm">' + h(persona.name) + '</div><div class="ag">' + h(persona.age) + '</div></div><div><p>' + h(persona.description) + '</p><div class="bp"><b>Как покупает:</b> ' + h(persona.buyingProcess) + '</div></div></div>' +
+        '<h3>Боли и как их закрыть</h3>' + tbl(['Боль', 'Когда ощущается', 'Что делает продукт'], arr(au.pains).map(function (p) { return [p.pain, p.trigger, p.howToUse]; })) +
+      '</section>' +
+
+      // Культура
+      '<section class="sec" id="culture" style="--c:' + SEC_COLOR.culture + '"><div class="sec-h"><i></i><h2>Культура и тренды</h2></div>' +
+        '<h3 style="margin-top:0">Форматы контента</h3>' + tbl(['Платформа', 'Формат', 'Идея для вас'], arr(cu.formats).map(function (f) { return [f.platform, f.format, f.idea]; })) +
+        '<h3>Эстетика</h3><ul class="list">' + arr(cu.aesthetics).map(function (a) { return '<li><b>' + h(a.trend) + '</b><div class="d">' + h(a.howToApply) + '</div></li>'; }).join('') + '</ul>' +
+        '<div class="dodont"><div><h3>Неписаные правила</h3><ul class="list plain">' + arr(cu.unwrittenRules).map(function (r) { return '<li>' + h(r) + '</li>'; }).join('') + '</ul></div>' +
+        '<div><h3>Чего нельзя делать</h3><ul class="list plain risk">' + arr(cu.taboos).map(function (r) { return '<li>' + h(r) + '</li>'; }).join('') + '</ul></div></div>' +
+      '</section>' +
+
+      // Бренд
+      '<section class="sec" id="brand" style="--c:' + SEC_COLOR.brand + '"><div class="sec-h"><i></i><h2>Пересборка бренда</h2></div>' +
+        '<h3 style="margin-top:0">Варианты названия</h3><div class="names">' + arr(br.naming).map(function (n) { return '<div><div class="nm"' + rtl(n.name) + '>' + h(n.name) + '</div><p>' + h(n.meaning) + '</p><p>' + h(n.why) + '</p><p class="s">Проверить: ' + h(n.check) + '</p></div>'; }).join('') + '</div>' +
+        '<h3>Слоганы на языке рынка</h3><ol class="list slogans">' + arr(br.slogans).map(function (s) { return '<li><div class="t"' + rtl(s.text) + '>' + h(s.text) + '</div><div><div>' + h(s.translation) + '</div><div class="s" style="color:var(--muted);font-size:15px;margin-top:4px">' + h(s.why) + '</div></div></li>'; }).join('') + '</ol>' +
+        '<h3>Голос бренда: ' + h(tone.archetype) + '</h3><p class="prose">' + h(tone.description) + '</p>' +
+        '<div class="dodont" style="margin-top:8px"><div><h3>Делаем</h3><ul class="list plain">' + arr(tone.do).map(function (x) { return '<li>' + h(x) + '</li>'; }).join('') + '</ul></div><div><h3>Не делаем</h3><ul class="list plain risk">' + arr(tone.dont).map(function (x) { return '<li>' + h(x) + '</li>'; }).join('') + '</ul></div></div>' +
+        (arr(tone.examples).length ? '<h3>Как звучит</h3><ul class="list plain">' + arr(tone.examples).map(function (x) { return '<li' + rtl(x) + '>' + h(x) + '</li>'; }).join('') + '</ul>' : '') +
+        '<h3>Что меняем</h3>' + tbl(['Элемент', 'Сейчас', 'Для рынка «' + (m.target || '') + '»'], arr(br.adaptation).map(function (a) { return [a.element, a.current, a.adapted]; })) +
+      '</section>' +
+
+      // Рынок
+      '<section class="sec" id="market" style="--c:' + SEC_COLOR.market + '"><div class="sec-h"><i></i><h2>Рынок и конкуренты</h2></div>' +
+        '<div class="scores two"><div><div class="k">Размер рынка</div><div class="v sm">' + h(mk.size) + '</div></div><div><div class="k">Рост</div><div class="v sm">' + h(mk.growth) + '</div></div><div><div class="k">Откуда цифры</div><p style="margin-top:6px">' + h(mk.sizeNote) + '</p></div></div>' +
+        '<h3>Конкуренты</h3>' + tbl(['Компания', 'Позиционирование', 'Цена', 'Каналы', 'Слабое место'], arr(mk.competitors).map(function (c) { return [c.name, c.positioning, c.price, c.channel, c.weakness]; })) +
+        '<h3>Свободные ниши</h3><ul class="list">' + arr(mk.niches).map(function (n) { return '<li><b>' + h(n.title) + '</b><div class="d">' + h(n.why) + '</div></li>'; }).join('') + '</ul>' +
+      '</section>' +
+
+      // Экономика
+      '<section class="sec" id="economics" style="--c:' + SEC_COLOR.economics + '"><div class="sec-h"><i></i><h2>Экономика</h2></div>' +
+        '<h3 style="margin-top:0">Ценовое позиционирование, ' + h(ec.currency) + '</h3>' +
+        tbl(['Сегмент', 'Позиционирование', 'Цена', 'Обоснование'], arr(ec.positioning).map(function (p) { var rec = ec.recommended && ec.recommended.segment && String(p.segment).toLowerCase().indexOf(String(ec.recommended.segment).toLowerCase().slice(0, 5)) >= 0; return { cls: rec ? 'you' : '', cells: [p.segment, p.positioning, p.price, p.rationale] }; })) +
+        (ec.recommended ? '<p class="insight mint"><span class="k">Рекомендуем: ' + h(ec.recommended.segment) + '</span>' + h(ec.recommended.why) + '</p>' : '') +
+        '<h3>Каналы продаж</h3><div class="split" role="img" aria-label="Доли каналов продаж">' + dist.map(function (x, i) { return '<i style="width:' + Math.max(4, Number(x.share) || 0) + '%;background:' + COLORS[i % 5] + '' + '">' + h(x.share) + '%</i>'; }).join('') + '</div>' +
+        '<div class="legend">' + dist.map(function (x, i) { return '<div><span class="sw" style="background:' + COLORS[i % 5] + '"></span><div><b>' + h(x.channel) + '</b><div class="muted" style="font-size:15px">' + h(x.why) + '</div></div><span class="pc">' + h(x.share) + '%</span></div>'; }).join('') + '</div>' +
+        '<h3>Линейка и цены</h3>' + tbl(['Продукт', 'Разово', 'Подписка или пакет', 'Роль'], arr(ec.priceMatrix).map(function (p) { return [p.product, p.oneTime, p.subscription, p.role]; })) +
+        '<h3>Юнит-экономика</h3>' + tbl(['Метрика', 'Значение', 'Пояснение'], arr(ec.unitEconomics).map(function (u) { return [u.metric, u.value, u.note]; })) +
+      '</section>' +
+
+      // Юридика
+      '<section class="sec" id="legal" style="--c:' + SEC_COLOR.legal + '"><div class="sec-h"><i></i><h2>Юридический аудит</h2></div><p class="prose">' + h(lg.summary) + '</p>' +
+        '<h3>Что нужно сделать</h3>' + tbl(['Шаг', 'Подробности', 'Стоимость', 'Срок', 'Приоритет'], arr(lg.steps).map(function (s) { return [s.title, s.detail, s.cost, s.time, { html: '<span class="pill ' + (s.priority === 'обязательно' ? 'must' : 'rec') + '">' + h(s.priority) + '</span>' }]; })) +
+        '<h3>Критичные риски</h3>' + tbl(['Риск', 'Что будет', 'Как предотвратить'], arr(lg.risks).map(function (r) { return [r.risk, r.consequence, r.prevention]; })) +
+        '<h3>Затраты на соответствие требованиям</h3>' + tbl(['Статья', 'Разово', 'В год', 'Срок'], arr(lg.costs).map(function (c) { return [c.item, c.oneTime, c.yearly, c.time]; })) +
+        '<p class="hint" style="margin-top:14px">' + h(lg.disclaimer) + '</p>' +
+      '</section>' +
+
+      // План
+      '<section class="sec" id="plan" style="--c:' + SEC_COLOR.plan + '"><div class="sec-h"><i></i><h2>План на 90 дней</h2></div><div class="stages">' + arr(rm.stages).map(function (s) {
+        return '<div class="stage"><div class="p">' + h(s.period) + '</div><h3>' + h(s.title) + '</h3><p class="g">' + h(s.goal) + '</p><ul>' + arr(s.tasks).map(function (t) { return '<li>' + h(t) + '</li>'; }).join('') + '</ul>' +
+          '<div class="pain"><b>Боль клиента:</b> ' + h(s.pain) + '</div><p class="res">Результат: ' + h(s.result) + '</p></div>';
+      }).join('') + '</div></section>' +
+
+      // KPI
+      '<section class="sec" id="kpi" style="--c:' + SEC_COLOR.kpi + '"><div class="sec-h"><i></i><h2>KPI на 90 дней</h2></div>' + tbl(['Метрика', 'Цель', 'Как измерять', 'Зачем'], arr(R.kpi).map(function (k) { return [k.metric, k.target, k.how, k.why]; })) +
+        (arr(m.sources).length ? '<h3>Источники, которые нашёл исследователь</h3><ol class="sources">' + arr(m.sources).map(function (s) { return '<li><a href="' + h(s.uri) + '" target="_blank" rel="noopener">' + h(s.title) + '</a></li>'; }).join('') + '</ol>' : '') +
+        (m.usage && m.usage.costUsd != null && m.mode === 'ai' ? '<p class="cost-line">Анализ занял ' + h(m.durationSec) + ' с. Использовано токенов: ' + (m.usage.input + m.usage.output).toLocaleString('ru-RU') + '. Себестоимость по тарифам Gemini: $' + h(m.usage.costUsd) + '.</p>' : '') +
+      '</section>' +
+      '</article></div>';
+    app.innerHTML = html;
+
+    // Действия
+    $('#aPdf').onclick = function () {
+      var t = document.title; document.title = 'Globient — ' + m.company + ' — ' + m.target;
+      try { window.print(); } catch (e) { /* печать запрещена */ }
+      document.title = t;
+      if (framed()) dialog('Скачать PDF', 'Если окно печати не открылось, значит сайт открыт в окне предпросмотра, где печать запрещена. Откройте сайт в обычном браузере (Chrome, Edge, Safari) и нажмите кнопку ещё раз. В окне печати выберите «Сохранить как PDF».');
+    };
+    var menu = $('#expMenu'), exp = $('#aExp');
+    exp.onclick = function (e) { e.stopPropagation(); var open = menu.classList.toggle('hidden') === false; exp.setAttribute('aria-expanded', open); menu.style.left = exp.offsetLeft + 'px'; };
+    document.addEventListener('click', closeMenu);
+    function closeMenu() { if (menu) { menu.classList.add('hidden'); exp.setAttribute('aria-expanded', 'false'); } }
+    $$('[data-exp]', menu).forEach(function (b) { b.onclick = function () { exportReport(R, b.dataset.exp); closeMenu(); }; });
+    var sh = $('#aShare');
+    sh.onclick = function () {
+      sh.disabled = true;
+      var p = (ctx.reportId && session && session.token)
+        ? (ctx.shareId ? Promise.resolve({ shareId: ctx.shareId }) : api('/api/reports/' + ctx.reportId + '/share', { method: 'POST' })).then(function (r) { ctx.shareId = r.shareId; return baseUrl() + '#/r/' + r.shareId; })
+        : (ctx.packed ? Promise.resolve(baseUrl() + '#/s/' + ctx.packed) : pack(R).then(function (code) { ctx.packed = code; return baseUrl() + '#/s/' + code; }));
+      p.then(function (url) {
+        return copy(url).then(function (ok) {
+          dialog('Ссылка на отчёт', (ok ? 'Ссылка уже скопирована. ' : '') + 'По ней отчёт можно только читать.' + (ctx.reportId ? '' : ' Весь отчёт хранится прямо в ссылке, поэтому она длинная.'), url);
+        });
+      }).catch(function (e) { toast(e.message); }).then(function () { sh.disabled = false; });
+    };
+    $('#aChat').onclick = function () { openChat(R, ctx); };
+
+    // Подсветка раздела в оглавлении
+    var links = $$('.toc a');
+    links.forEach(function (a) { a.onclick = function (e) { e.preventDefault(); document.getElementById(a.dataset.sec).scrollIntoView({ behavior: 'smooth' }); }; });
+    var io = 'IntersectionObserver' in window ? new IntersectionObserver(function (ents) {
+      ents.forEach(function (en) { if (en.isIntersecting) links.forEach(function (a) { a.classList.toggle('on', a.dataset.sec === en.target.id); if (a.dataset.sec === en.target.id && a.scrollIntoView && window.innerWidth <= 960) a.parentNode.scrollLeft = a.offsetLeft - 28; }); });
+    }, { rootMargin: '-20% 0px -70% 0px' }) : null;
+    if (io) $$('.sec').forEach(function (s) { io.observe(s); });
+    cleanup = function () { if (io) io.disconnect(); document.removeEventListener('click', closeMenu); };
+  }
+
+  function copy(text) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text).then(function () { return true; }, function () { return legacyCopy(text); });
+    return Promise.resolve(legacyCopy(text));
+  }
+  function legacyCopy(text) {
+    var ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select();
+    var ok = false; try { ok = document.execCommand('copy'); } catch (e) { /* */ } ta.remove(); return ok;
+  }
+
+  /* ═════════ Ссылки и окна ═════════ */
+  function framed() { try { return window.self !== window.top; } catch (e) { return true; } }
+  function baseUrl() { return location.protocol === 'file:' ? location.href.split('#')[0] : location.origin + location.pathname; }
+  function b64u(bytes) { var bin = ''; for (var i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]); return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); }
+  function unb64u(str) { str = str.replace(/-/g, '+').replace(/_/g, '/'); while (str.length % 4) str += '='; var bin = atob(str), out = new Uint8Array(bin.length); for (var i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i); return out; }
+  function pack(R) {
+    var bytes = new TextEncoder().encode(JSON.stringify(R));
+    if (!window.CompressionStream) return Promise.resolve('j' + b64u(bytes));
+    var cs = new Blob([bytes]).stream().pipeThrough(new CompressionStream('gzip'));
+    return new Response(cs).arrayBuffer().then(function (buf) { return 'z' + b64u(new Uint8Array(buf)); });
+  }
+  function unpack(code) {
+    var bytes = unb64u(code.slice(1));
+    if (code[0] === 'j') return Promise.resolve(JSON.parse(new TextDecoder().decode(bytes)));
+    var ds = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+    return new Response(ds).text().then(JSON.parse);
+  }
+  function dialog(title, text, value, big) {
+    var old = $('.modal'); if (old) old.remove();
+    var d = document.createElement('div'); d.className = 'modal'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-modal', 'true');
+    d.innerHTML = '<div class="modal-box"><h3>' + h(title) + '</h3><p>' + h(text) + '</p>' +
+      (value != null ? (big ? '<textarea class="in" readonly rows="10">' + h(value) + '</textarea>' : '<input class="in" readonly value="' + h(value) + '">') : '') +
+      '<div class="modal-actions">' + (value != null ? '<button class="btn small" type="button" data-copy>Скопировать</button>' : '') + '<button class="btn small ghost" type="button" data-close>Закрыть</button></div></div>';
+    document.body.appendChild(d);
+    var field = $('.in', d); if (field) { field.focus(); field.select(); }
+    d.addEventListener('click', function (e) {
+      if (e.target === d || e.target.hasAttribute('data-close')) d.remove();
+      if (e.target.hasAttribute('data-copy')) { field.select(); copy(value).then(function (ok) { e.target.textContent = ok ? 'Скопировано' : 'Выделено: нажмите Ctrl+C'; }); }
+    });
+  }
+
+  /* ═════════ Экспорт ═════════ */
+  function download(name, text, type) {
+    var blob = new Blob([text], { type: type + ';charset=utf-8' });
+    var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name;
+    document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+  }
+  function slug(s) { return String(s || 'report').toLowerCase().replace(/[^\wа-яё]+/gi, '-').replace(/^-|-$/g, '').slice(0, 40); }
+  function mdTable(head, rows) {
+    var c = function (x) { return String(x == null ? '' : x).replace(/\|/g, '/').replace(/\n/g, ' '); };
+    return '| ' + head.join(' | ') + ' |\n|' + head.map(function () { return '---'; }).join('|') + '|\n' + rows.map(function (r) { return '| ' + r.map(c).join(' | ') + ' |'; }).join('\n') + '\n';
+  }
+  function toMarkdown(R) {
+    var m = R.meta, o = R.overview, b = R.brand, e = R.economics, l = R.legal;
+    var s = '# ' + m.company + ' → ' + m.target + ': техническое задание для команды\n\n' +
+      '> ' + m.origin + ' → ' + m.target + ' · ' + m.industry + ' · ' + new Date(m.createdAt).toLocaleDateString('ru-RU') + '\n\n' +
+      '## Цель\n\n' + o.verdict + '\n\n**УТП:** ' + o.usp + '\n\n**Главная мысль:** ' + o.keyInsight + '\n\n';
+    s += '## План работ на 90 дней\n\n';
+    arr(R.roadmap.stages).forEach(function (st) { s += '### ' + st.period + ': ' + st.title + '\n\nЦель: ' + st.goal + '\n\n' + arr(st.tasks).map(function (t) { return '- [ ] ' + t; }).join('\n') + '\n\nБоль клиента: ' + st.pain + '\nРезультат: ' + st.result + '\n\n'; });
+    s += '## KPI\n\n' + mdTable(['Метрика', 'Цель', 'Как измерять'], arr(R.kpi).map(function (k) { return [k.metric, k.target, k.how]; })) + '\n';
+    s += '## Бренд\n\nНазвания: ' + arr(b.naming).map(function (n) { return n.name; }).join(', ') + '\n\nСлоганы:\n' + arr(b.slogans).map(function (x) { return '- ' + x.text + ' (' + x.translation + ')'; }).join('\n') + '\n\nГолос бренда: ' + (b.tone && b.tone.archetype) + '. ' + (b.tone && b.tone.description) + '\n\n';
+    s += mdTable(['Элемент', 'Сейчас', 'Адаптация'], arr(b.adaptation).map(function (a) { return [a.element, a.current, a.adapted]; })) + '\n';
+    s += '## Цены (' + e.currency + ')\n\n' + mdTable(['Продукт', 'Разово', 'Подписка', 'Роль'], arr(e.priceMatrix).map(function (p) { return [p.product, p.oneTime, p.subscription, p.role]; })) + '\nКаналы: ' + arr(e.distribution).map(function (d) { return d.channel + ' ' + d.share + '%'; }).join(', ') + '\n\n';
+    s += '## Юридика\n\n' + arr(l.steps).map(function (x) { return '- [ ] ' + x.title + ' — ' + x.detail + ' (' + x.cost + ', ' + x.time + ', ' + x.priority + ')'; }).join('\n') + '\n\n' + l.disclaimer + '\n\n';
+    s += '## Контент\n\n' + arr(R.culture.formats).map(function (f) { return '- [ ] ' + f.platform + ': ' + f.format + ' — ' + f.idea; }).join('\n') + '\n\n---\nСоздано в Globient\n';
+    return s;
+  }
+  function toJiraCsv(R) {
+    var rows = [['Summary', 'Issue Type', 'Priority', 'Labels', 'Description']];
+    arr(R.roadmap.stages).forEach(function (st, i) {
+      arr(st.tasks).forEach(function (t) { rows.push([cut(t, 240), 'Task', i === 0 ? 'High' : 'Medium', 'globient stage-' + (i + 1), st.period + ' · ' + st.title + '. Цель: ' + st.goal + '. Боль клиента: ' + st.pain]); });
+    });
+    arr(R.legal.steps).forEach(function (s) { rows.push([cut('Юридика: ' + s.title, 240), 'Task', s.priority === 'обязательно' ? 'Highest' : 'Medium', 'globient legal', s.detail + ' Стоимость: ' + s.cost + '. Срок: ' + s.time]); });
+    arr(R.culture.formats).forEach(function (f) { rows.push([cut('Контент: ' + f.platform + ' — ' + f.format, 240), 'Task', 'Medium', 'globient content', f.idea]); });
+    arr(R.kpi).forEach(function (k) { rows.push([cut('Настроить метрику: ' + k.metric, 240), 'Task', 'Low', 'globient kpi', 'Цель: ' + k.target + '. Как измерять: ' + k.how]); });
+    return '﻿' + rows.map(function (r) { return r.map(function (c) { return '"' + String(c == null ? '' : c).replace(/"/g, '""') + '"'; }).join(','); }).join('\r\n');
+  }
+  function exportReport(R, kind) {
+    if (framed()) {
+      var txt = kind === 'jira' ? toJiraCsv(R).slice(1) : toMarkdown(R);
+      dialog(kind === 'jira' ? 'Задачи для Jira (CSV)' : 'Задачи для команды (Markdown)', 'В окне предпросмотра скачивание запрещено, поэтому вот текст файла. Скопируйте его или откройте сайт в обычном браузере.', txt, true);
+    }
+    var base = 'globient-' + slug(R.meta.company) + '-' + slug(R.meta.target);
+    if (kind === 'jira') { download(base + '-jira.csv', toJiraCsv(R), 'text/csv'); toast('Файл для Jira скачан'); }
+    else { download(base + (kind === 'notion' ? '-notion' : '') + '.md', toMarkdown(R), 'text/markdown'); toast(kind === 'notion' ? 'Файл скачан. В Notion: Import → Markdown' : 'Markdown-файл скачан'); }
+  }
+
+  /* ═════════ ИИ-ассистент ═════════ */
+  var chatEl = document.getElementById('chat'), chatLog = document.getElementById('chatLog'), chatCtx = null, chatMsgs = [];
+  function openChat(R, ctx) {
+    if (!chatCtx || chatCtx.R !== R) {
+      chatCtx = { R: R, ctx: ctx }; chatMsgs = [];
+      chatLog.innerHTML = '<div class="msg a">Я прочитал отчёт про «' + h(R.meta.company) + '» и рынок «' + h(R.meta.target) + '». Спросите про любой раздел или попросите другой вариант.</div>';
+      var sugg = ['С чего начать на этой неделе?', 'Какой бюджет нужен на первый месяц?', 'Напиши пост для ' + (arr(R.culture && R.culture.formats)[0] || {}).platform, 'Какие документы нужны в первую очередь?'];
+      document.getElementById('chatSugg').innerHTML = sugg.map(function (s) { return '<button type="button">' + h(s) + '</button>'; }).join('');
+      $$('#chatSugg button').forEach(function (b) { b.onclick = function () { ask(b.textContent); }; });
+    }
+    chatEl.classList.add('open'); chatEl.setAttribute('aria-hidden', 'false');
+    setTimeout(function () { document.getElementById('chatInput').focus(); }, 200);
+  }
+  function closeChat() { chatEl.classList.remove('open'); chatEl.setAttribute('aria-hidden', 'true'); }
+  document.getElementById('chatClose').onclick = closeChat;
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeChat(); });
+  function addMsg(role, text, sources) {
+    var d = document.createElement('div'); d.className = 'msg ' + (role === 'user' ? 'u' : 'a'); d.textContent = text;
+    if (sources && sources.length) d.insertAdjacentHTML('beforeend', '<div class="src">Источники: ' + sources.map(function (s) { return '<a href="' + h(s.uri) + '" target="_blank" rel="noopener">' + h(s.title) + '</a>'; }).join(', ') + '</div>');
+    chatLog.appendChild(d); chatLog.scrollTop = chatLog.scrollHeight; return d;
+  }
+  function ask(q) {
+    q = String(q || '').trim(); if (!q || !chatCtx) return;
+    document.getElementById('chatSugg').innerHTML = '';
+    addMsg('user', q); chatMsgs.push({ role: 'user', text: q });
+    var typing = addMsg('assistant', 'Думаю…'); typing.classList.add('typing');
+    var c = chatCtx.ctx;
+    checkServer().then(function (hl) {
+      if (!hl.ok) return { text: 'Сервер Globient не запущен, поэтому ИИ-ассистент недоступен. Запустите сервер командой npm start и откройте сайт по адресу http://localhost:3000.' };
+      return api('/api/chat', { method: 'POST', body: { reportId: c.reportId, shareId: c.shared ? c.shareId : undefined, report: (c.reportId || (c.shared && c.shareId)) ? undefined : chatCtx.R, messages: chatMsgs } });
+    }).then(function (r) { typing.remove(); addMsg('assistant', r.text, r.sources); chatMsgs.push({ role: 'assistant', text: r.text }); })
+      .catch(function (e) { typing.remove(); addMsg('assistant', 'Не получилось получить ответ: ' + e.message); chatMsgs.pop(); });
+  }
+  function sendChat() { var i = document.getElementById('chatInput'); ask(i.value); i.value = ''; }
+  document.getElementById('chatForm').addEventListener('submit', function (e) { e.preventDefault(); sendChat(); });
+  document.getElementById('chatSend').onclick = sendChat;
+  document.getElementById('chatInput').addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); sendChat(); } });
+
+  /* ═════════ Мои отчёты ═════════ */
+  function reportsPage() {
+    var local = Object.values(store.get('glb_local_reports', {})).filter(function (r) { return session && r.owner === session.email; });
+    function row(r, href, status) {
+      return '<a href="' + href + '"><div><b>' + h(r.company) + ' → ' + h(r.target) + '</b><br><span>' + h(r.industry) + '</span></div><span>' + new Date(r.createdAt).toLocaleDateString('ru-RU') + '</span><span class="st">' + status + '</span></a>';
+    }
+    if (!session) return loginPage();
+    app.innerHTML = '<div class="page"><h1>Мои отчёты</h1><p class="muted">' + h(session.email) + ' · <button class="link" id="lo">Выйти</button></p><div class="reports" id="list"><p class="empty">Загружаем…</p></div><p style="margin-top:32px"><a class="btn" href="#/brief">Новый анализ</a></p></div>';
+    $('#lo').onclick = function () { logout(); render(); };
+    var localRows = local.sort(function (a, b) { return b.createdAt - a.createdAt; }).map(function (r) { return row({ company: r.brief.company, target: r.brief.target, industry: r.brief.industry, createdAt: r.createdAt }, '#/local/' + r.id, 'в браузере'); }).join('');
+    var p = session.token ? api('/api/reports').then(function (j) { return j.reports.map(function (r) { return row(r, r.status === 'processing' ? '#/wait/' + r.id + '/' + r.jobId : '#/report/' + r.id, r.status === 'processing' ? 'в работе' : r.status === 'failed' ? 'ошибка' : r.mode === 'ai' ? 'готов' : 'запасной режим'); }).join(''); }) : Promise.resolve('');
+    p.catch(function (e) { if (e.status === 401) { logout(); render(); } return ''; }).then(function (rows) {
+      if (!session) return;
+      $('#list').innerHTML = (rows || '') + localRows || '<p class="empty">Отчётов пока нет. Заполните бриф, и первый отчёт появится здесь.</p>';
+    });
+  }
+
+  function loginPage() {
+    app.innerHTML = '<div class="page" style="max-width:520px"><h1>Вход</h1><p class="muted" style="margin-bottom:32px">Войдите, чтобы увидеть свои отчёты. Нет аккаунта? Он создаётся на последнем шаге брифа.</p>' +
+      '<form id="lf" novalidate><div class="alert hidden" id="lErr" role="alert"></div>' +
+      '<div class="field"><label for="lEmail">Email</label><input class="in" id="lEmail" type="email" autocomplete="email"></div>' +
+      '<div class="field"><label for="lPw">Пароль</label><input class="in" id="lPw" type="password" autocomplete="current-password"></div>' +
+      '<div class="ob-nav" style="margin-top:12px"><a href="#/brief" class="link">Заполнить бриф</a><button class="btn" type="button" id="lBtn">Войти</button></div></form></div>';
+    $('#lf').addEventListener('submit', function (e) { e.preventDefault(); });
+    ['#lEmail', '#lPw'].forEach(function (id) { $(id).addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); doLogin(); } }); });
+    $('#lBtn').onclick = doLogin;
+    function doLogin() {
+      var email = $('#lEmail').value.trim().toLowerCase(), pw = $('#lPw').value, er = $('#lErr');
+      er.classList.add('hidden');
+      checkServer().then(function (hl) {
+        if (hl.ok) return api('/api/auth/login', { method: 'POST', body: { email: email, password: pw } }).then(function (r) { session = { token: r.token, email: r.email, name: r.name }; });
+        return sha(pw + '|' + email).then(function (hash) { var u = store.get('glb_local_users', {}); if (u[email] !== hash) throw new Error('Неверный email или пароль'); session = { local: true, email: email }; });
+      }).then(function () { store.set('glb_session', session); render(); })
+        .catch(function (e2) { er.textContent = e2.message; er.classList.remove('hidden'); });
+    }
+  }
+
+  window.addEventListener('error', function (e) { if (e && e.message) toast('Что-то пошло не так: ' + e.message + '. Обновите страницу.'); });
+  render();
+})();
+
+</script>
+</body>
+</html>
